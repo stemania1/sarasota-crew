@@ -1,4 +1,5 @@
 import { readdir, readFile } from "node:fs/promises";
+import path from "node:path";
 import { PGlite } from "@electric-sql/pglite";
 import { headers } from "next/headers";
 import { connection } from "next/server";
@@ -108,18 +109,42 @@ async function localDatabase(): Promise<PGlite> {
   return cache.dbLocal;
 }
 
+function migrationsDirectory(): string {
+  // The file trace keeps migrations/ at the deployment root. That root is
+  // process.cwd() on Vercel and for `next start`.
+  return path.join(process.cwd(), "migrations");
+}
+
+async function migrationFiles(dir: string): Promise<string[]> {
+  let entries: string[];
+  try {
+    entries = await readdir(dir);
+  } catch (error) {
+    const reason = error instanceof Error ? error.message : String(error);
+    throw new Error(`SQL migrations directory is not readable: ${dir} (${reason})`);
+  }
+  const files = entries.filter((file) => file.endsWith(".sql")).sort();
+  if (files.length === 0) {
+    throw new Error(`No SQL migrations found in ${dir}. Refusing to start an empty in-memory database.`);
+  }
+  return files;
+}
+
 async function startLocal(): Promise<PGlite> {
   // Two processes writing one PGlite folder corrupt it, and production builds run
   // several workers, so production builds and servers get a fresh in-memory database.
+  // `undefined` selects PGlite's memory filesystem, so Vercel's read-only
+  // function filesystem is never asked to write `.pglite`.
   const db = new PGlite(process.env.NODE_ENV === "production" ? undefined : ".pglite");
   try {
     await db.exec("create table if not exists schema_migrations (name text primary key)");
     const done = new Set(
       (await db.query<{ name: string }>("select name from schema_migrations")).rows.map((row) => row.name),
     );
-    const files = (await readdir("migrations").catch(() => [])).filter((file) => file.endsWith(".sql")).sort();
+    const dir = migrationsDirectory();
+    const files = await migrationFiles(dir);
     for (const file of files.filter((name) => !done.has(name))) {
-      const migration = await readFile(`migrations/${file}`, "utf8");
+      const migration = await readFile(path.join(dir, file), "utf8");
       await db.transaction(async (tx) => {
         await tx.exec(migration);
         await tx.query("insert into schema_migrations (name) values ($1)", [file]);
