@@ -30,16 +30,17 @@ function safeNext(value: FormDataEntryValue | null): string {
   const next = typeof value === "string" ? value : "";
   if (next === "/member/documents" || next === "/member/profile" || /^\/member\/documents\/\d+$/.test(next)) return next;
   if (next === "/admin" || /^\/admin\/[a-z]+$/.test(next)) return next;
+  if (next === "/board" || /^\/board\/documents\/\d+$/.test(next)) return next;
   return "/member/documents";
 }
 
 function postedDemo(value: FormDataEntryValue | null): DemoKey | null {
-  return value === "admin" || value === "member" ? value : null;
+  return value === "admin" || value === "member" || value === "board" ? value : null;
 }
 
 const TIMEZONES = ["America/New_York", "America/Chicago", "America/Denver", "America/Los_Angeles", "UTC"];
 const LANGUAGES = ["en-US", "en-GB", "es"];
-const ROLES = ["member", "parent", "coach", "staff", "admin"];
+const ROLES = ["member", "parent", "coach", "board", "staff", "admin"];
 const MEMBER_STATUS = ["active", "inactive"];
 const WAIVERS = ["pending", "complete", "expired"];
 const ORDER_STATUS = ["requested", "fulfilled", "cancelled"];
@@ -543,7 +544,7 @@ export async function saveDocument(formData: FormData) {
     const title = textValue(formData, "title", 160, true, "a title");
     const category = textValue(formData, "category", 80, true, "a category");
     const description = textValue(formData, "description", 400, false, "a description");
-    const visibility = choice(textValue(formData, "visibility", 20, true, "an audience"), ["member", "public"], "an audience");
+    const visibility = choice(textValue(formData, "visibility", 20, true, "an audience"), ["member", "public", "board"], "an audience");
     const content = textValue(formData, "content_text", 100000, false, "document text");
     let mime = "text/plain";
     let filename = `${title.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 60) || "document"}.txt`;

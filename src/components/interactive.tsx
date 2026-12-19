@@ -79,7 +79,7 @@ function flatten(items: NavItem[], depth = 0): { href: string; label: string; de
   ]);
 }
 
-export function MainNav({ mode }: { mode: "member" | "guest" }) {
+export function MainNav({ mode, canBoard = false }: { mode: "member" | "guest"; canBoard?: boolean }) {
   const pathname = usePathname();
   const [open, setOpen] = useState(false);
   const links = useMemo(() => flatten(NAV), []);
@@ -88,6 +88,9 @@ export function MainNav({ mode }: { mode: "member" | "guest" }) {
     <div className="nav-tools">
       <div className="desktop-nav">
         <Menu items={NAV} />
+        {canBoard ? (
+          <Link href="/board" className={pathname === "/board" || pathname.startsWith("/board/") ? "nav-text active" : "nav-text"}>Board</Link>
+        ) : null}
         {mode === "member" ? (
           <form action={leavePortal}>
             <button className="logout-btn" type="submit">Logout</button>
@@ -106,6 +109,7 @@ export function MainNav({ mode }: { mode: "member" | "guest" }) {
               {link.label}
             </Link>
           ))}
+          {canBoard ? <Link href="/board">Board portal</Link> : null}
           {mode === "member" ? (
             <form action={leavePortal}><button type="submit">Logout</button></form>
           ) : (

@@ -112,13 +112,14 @@ export async function SiteView({ slug, query, canWrite, viewerName, simulated, d
               {demoLogin ? (
                 <>
                   <p>Log in with a demo club account. The session is stored in this browser and does not need a Grok Build sign-in header. The password box is not submitted or stored.</p>
-                  <p>Demo admin opens the member portal and the staff portal. Demo member opens the member portal only.</p>
+                  <p>Demo admin opens the member portal, the board portal, and the staff portal. Demo board member opens the member portal and the board portal. Demo member opens the member portal only.</p>
                   <form action={enterPortal}>
                     <input type="hidden" name="next" value={q(query, "next") ?? "/member/documents"} />
                     <label className="field">
                       <span>Account</span>
                       <select name="account" defaultValue="admin">
                         <option value="admin">Demo admin</option>
+                        <option value="board">Demo board member</option>
                         <option value="member">Demo member</option>
                       </select>
                     </label>
@@ -128,7 +129,7 @@ export async function SiteView({ slug, query, canWrite, viewerName, simulated, d
                 </>
               ) : canWrite ? (
                 <>
-                  <p>You are signed in as {viewerName}. Log in opens the member portal when the club directory includes this account. Staff and admin roles also open the staff portal.</p>
+                  <p>You are signed in as {viewerName}. Log in opens the member portal when the club directory includes this account. Board, staff, and admin roles also open the board portal. Staff and admin roles open the staff portal.</p>
                   <form action={enterPortal}>
                     <input type="hidden" name="next" value={q(query, "next") ?? "/member/documents"} />
                     <label className="field"><span>Username</span><input name="username" defaultValue={viewerName} readOnly /></label>
@@ -139,6 +140,7 @@ export async function SiteView({ slug, query, canWrite, viewerName, simulated, d
                 </>
               ) : <p>The member portal opens when this app recognizes a signed-in viewer and the club directory includes that account.</p>}
               <p><Link href="/register">Register</Link> · <Link href="/remind">Remind username</Link> · <Link href="/reset">Reset access</Link></p>
+              <p className="muted"><Link href="/board">Board Portal</Link></p>
             </div>
           ) : page ? <Markdown source={page.body} /> : null}
         </div>

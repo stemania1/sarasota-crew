@@ -6,8 +6,11 @@ Public website, member portal, and staff admin for Sarasota Crew. One Next.js ap
 
 - `src/app/(site)` — public pages, including `/login`
 - `src/app/member` — member documents and profile
+- `src/app/board` — board financial dashboard and board documents
 - `src/app/admin` — staff admin
 - `src/app/api/documents` — document download
+- `src/app/api/board/filings` — authenticated Form 990 XML download
+- `data/board-990s` — verified Form 990 extracts used by `/board`
 - `src/server/actions.ts` — forms and admin saves
 - `src/lib` — database, access, and the Vercel demo session
 - `migrations/` — Postgres schema and seed
@@ -29,7 +32,8 @@ On your own machine, with neither `VERCEL` nor `CURSOR_APP_ID` set, a request wi
 
 Vercel sets `VERCEL` and does not send Grok Build identity headers, so the local simulated viewer is not used. `/login` offers two demo accounts instead. The password box is not submitted and is not stored.
 
-- **Demo admin** — `/member/documents`, `/member/profile`, and `/admin`
+- **Demo admin** — `/member/documents`, `/member/profile`, `/board`, and `/admin`
+- **Demo board member** — `/member/documents`, `/member/profile`, and `/board`
 - **Demo member** — `/member/documents` and `/member/profile`
 
 Logout closes that demo session and returns the top nav to Login.

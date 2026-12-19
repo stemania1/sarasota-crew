@@ -15,7 +15,11 @@ export async function GET(request: Request, context: { params: Promise<{ id: str
     const viewer = await viewerFromRequest(request);
     if (!viewer.verified) return new Response("Sign in required", { status: 401 });
     const access = await lookupAccess(viewer);
-    if (!access.member) return new Response("The club directory does not include this account.", { status: 403 });
+    if (doc.visibility === "board") {
+      if (!access.board) return new Response("Board access required", { status: 403 });
+    } else if (!access.member) {
+      return new Response("The club directory does not include this account.", { status: 403 });
+    }
   }
 
   const inline = new URL(request.url).searchParams.get("inline") === "1";

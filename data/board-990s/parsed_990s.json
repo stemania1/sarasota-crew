@@ -1,0 +1,1417 @@
+{
+  "FY2023": {
+    "info": {
+      "tax_period_begin": "2022-08-01",
+      "tax_period_end": "2023-07-31",
+      "return_ts": "2024-10-14T09:36:08-04:00",
+      "preparer_firm": "MILLER & MILLER PA CPA",
+      "preparer_name": "MARC A MILLER",
+      "officer_signer": "CASEY GALVANEK",
+      "officer_title": "CEO",
+      "schedules": [
+        "IRS990",
+        "IRS990ScheduleA",
+        "IRS990ScheduleB",
+        "IRS990ScheduleD",
+        "IRS990ScheduleG",
+        "IRS990ScheduleL",
+        "IRS990ScheduleO"
+      ]
+    },
+    "part1": {
+      "employees": 40,
+      "volunteers": 0,
+      "voting_members": 9,
+      "indep_voting_members": 9,
+      "py_rev": 55795,
+      "cy_rev": 1940825,
+      "py_exp": 161571,
+      "cy_exp": 1989359,
+      "py_net": -105776,
+      "cy_net": -48534,
+      "assets_boy": 3057661,
+      "assets_eoy": 4368324,
+      "liab_boy": 472646,
+      "liab_eoy": 1909005,
+      "net_assets_boy": 2585015,
+      "net_assets_eoy": 2459319
+    },
+    "part8": {
+      "1a_federated": 0,
+      "1b_membership": 0,
+      "1c_fundraising": 0,
+      "1d_related": 0,
+      "1e_govt_grants": 0,
+      "1f_all_other_contrib": 102640,
+      "1g_noncash": 0,
+      "1h_total_contrib": 102640,
+      "2_program_items": [
+        {
+          "desc": "ASSESSMENTS",
+          "code": "713990",
+          "amt": 1027782
+        },
+        {
+          "desc": "SCHOLARSHIPS/TUITION/DUES",
+          "code": "713990",
+          "amt": 674021
+        },
+        {
+          "desc": "EQUIPMENT RENTAL",
+          "code": null,
+          "amt": 9475
+        },
+        {
+          "desc": "SCHOOL BUS PROGRAM",
+          "code": null,
+          "amt": 4555
+        },
+        {
+          "desc": "BOAT TRANSPORT",
+          "code": null,
+          "amt": 2500
+        }
+      ],
+      "2g_total_program": 1719683,
+      "3_invest_income": 0,
+      "6a_gross_rents_real": 0,
+      "6b_rental_exp_real": 0,
+      "6c_net_rental_real": 0,
+      "6d_net_rental_total": 0,
+      "7a_gross_sales_sec": 0,
+      "7a_gross_sales_other": 184773,
+      "7b_cost_other": 37521,
+      "7c_gain_other": 147252,
+      "7d_net_gain_sales": 147252,
+      "8a_gross_fundraising": 0,
+      "8b_direct_fundraising": 20316,
+      "8c_net_fundraising": -3786,
+      "10a_gross_inventory": 21415,
+      "10b_cogs": 48328,
+      "10c_net_inventory": -26913,
+      "11_other_rev_items": [
+        {
+          "desc": "MISCELLANEOUS",
+          "code": null,
+          "amt": 1949
+        }
+      ],
+      "11e_total_other_rev": 1949,
+      "12_total_rev": 1940825
+    },
+    "part9": {
+      "7_other_salaries": {
+        "total": 502331,
+        "prog": 391818,
+        "mgmt": 80373,
+        "fund": 30140
+      },
+      "9_other_emp_ben": {
+        "total": 66770,
+        "prog": 52081,
+        "mgmt": 10683,
+        "fund": 4006
+      },
+      "10_payroll_taxes": {
+        "total": 38563,
+        "prog": 30079,
+        "mgmt": 6170,
+        "fund": 2314
+      },
+      "11c_fees_acct": {
+        "total": 700,
+        "prog": 700,
+        "mgmt": 0,
+        "fund": 0
+      },
+      "11g_fees_other": {
+        "total": 14551,
+        "prog": 14551,
+        "mgmt": 0,
+        "fund": 0
+      },
+      "12_advertising": {
+        "total": 23911,
+        "prog": 23911,
+        "mgmt": 0,
+        "fund": 0
+      },
+      "13_office": {
+        "total": 5449,
+        "prog": 3945,
+        "mgmt": 1504,
+        "fund": 0
+      },
+      "16_occupancy": {
+        "total": 84997,
+        "prog": 66298,
+        "mgmt": 13599,
+        "fund": 5100
+      },
+      "17_travel": {
+        "total": 254777,
+        "prog": 254777,
+        "mgmt": 0,
+        "fund": 0
+      },
+      "19_conferences": {
+        "total": 1089,
+        "prog": 1089,
+        "mgmt": 0,
+        "fund": 0
+      },
+      "20_interest": {
+        "total": 43269,
+        "prog": 43269,
+        "mgmt": 0,
+        "fund": 0
+      },
+      "22_depreciation": {
+        "total": 289328,
+        "prog": 289328,
+        "mgmt": 0,
+        "fund": 0
+      },
+      "23_insurance": {
+        "total": 33946,
+        "prog": 33946,
+        "mgmt": 0,
+        "fund": 0
+      },
+      "24_other_items": [
+        {
+          "desc": "MISC REGATTA COSTS",
+          "total": 152765,
+          "prog": 152765,
+          "mgmt": 0,
+          "fund": 0
+        },
+        {
+          "desc": "MEALS/FOOD",
+          "total": 99344,
+          "prog": 99344,
+          "mgmt": 0,
+          "fund": 0
+        },
+        {
+          "desc": "PARTS TOOLS AND SUPPLIES",
+          "total": 88189,
+          "prog": 88189,
+          "mgmt": 0,
+          "fund": 0
+        },
+        {
+          "desc": "MOBILE UNIT RETURNED",
+          "total": 58971,
+          "prog": 58971,
+          "mgmt": 0,
+          "fund": 0
+        }
+      ],
+      "24e_all_other": {
+        "total": 230409,
+        "prog": 225868,
+        "mgmt": 3457,
+        "fund": 1084
+      },
+      "25_total": {
+        "total": 1989359,
+        "prog": 1830929,
+        "mgmt": 115786,
+        "fund": 42644
+      }
+    },
+    "part10": {
+      "10a_lbe_cost": 4888868,
+      "10b_lbe_accum_depr": 1514439,
+      "1_cash_non_int": {
+        "boy": 408542,
+        "eoy": 351786
+      },
+      "2_savings_temp": {
+        "boy": 28131,
+        "eoy": 0
+      },
+      "3_pledges_rec": {
+        "boy": 139988,
+        "eoy": 81988
+      },
+      "8_inventories": {
+        "boy": 41377,
+        "eoy": 55411
+      },
+      "10c_lbe_net": {
+        "boy": 2016620,
+        "eoy": 3374429
+      },
+      "15_other_assets": {
+        "boy": 381447,
+        "eoy": 490145
+      },
+      "16_total_assets": {
+        "boy": 3057661,
+        "eoy": 4368324
+      },
+      "17_ap_accrued": {
+        "boy": 30267,
+        "eoy": 224291
+      },
+      "19_deferred_rev": {
+        "boy": 242198,
+        "eoy": 29565
+      },
+      "23_secured_mortgages": {
+        "boy": 200181,
+        "eoy": 1654631
+      },
+      "25_other_liab": {
+        "boy": 0,
+        "eoy": 518
+      },
+      "26_total_liab": {
+        "boy": 472646,
+        "eoy": 1909005
+      },
+      "27_na_without_restr": {
+        "boy": 2585015,
+        "eoy": 2459319
+      },
+      "32_total_na": {
+        "boy": 2585015,
+        "eoy": 2459319
+      },
+      "33_total_liab_na": {
+        "boy": 3057661,
+        "eoy": 4368324
+      }
+    },
+    "part11": {
+      "1_total_rev": 0,
+      "2_total_exp": 0,
+      "3_rev_less_exp": 0,
+      "4_na_boy": 2585015,
+      "5_net_unrealized_inv": 0,
+      "6_donated_services": 0,
+      "7_invest_exp": 0,
+      "8_prior_period_adj": -77162,
+      "9_other_changes_na": 0,
+      "10_na_eoy": 2459319
+    },
+    "part6_12": {
+      "acct_method_cash": false,
+      "acct_method_accrual": true,
+      "acct_method_other": null,
+      "compiled_or_reviewed": "false",
+      "audited": "false",
+      "audit_committee": null,
+      "conflict_policy": "true",
+      "whistleblower_policy": "true",
+      "doc_retention_policy": "true",
+      "comp_process_ceo": "true",
+      "comp_process_other": "false",
+      "form990_provided_to_board": "false",
+      "minutes_board": null,
+      "minutes_committee": null,
+      "material_diversion": "false",
+      "family_or_biz_rel": "false",
+      "books_in_care_of": "CASEY GALVANEK"
+    },
+    "part7": [
+      {
+        "name": "DAN DELEO",
+        "title": "DIRECTOR",
+        "hrs": "1.00",
+        "comp": 0,
+        "other_comp": 0
+      },
+      {
+        "name": "JIM DENIRO",
+        "title": "TREASURER",
+        "hrs": "1.00",
+        "comp": 0,
+        "other_comp": 0
+      },
+      {
+        "name": "ROY DUPUIS",
+        "title": "VICE CHAIRMA",
+        "hrs": "1.00",
+        "comp": 0,
+        "other_comp": 0
+      },
+      {
+        "name": "EVE GOLDBERG",
+        "title": "CHAIRMAN",
+        "hrs": "1.00",
+        "comp": 0,
+        "other_comp": 0
+      },
+      {
+        "name": "KEN JACKSON",
+        "title": "DIRECTOR",
+        "hrs": "1.00",
+        "comp": 0,
+        "other_comp": 0
+      },
+      {
+        "name": "SUSAN KONECNY",
+        "title": "SECRETARY",
+        "hrs": "1.00",
+        "comp": 0,
+        "other_comp": 0
+      },
+      {
+        "name": "SUSIE PELTON",
+        "title": "DIRECTOR",
+        "hrs": "1.00",
+        "comp": 0,
+        "other_comp": 0
+      },
+      {
+        "name": "KIM SEYER",
+        "title": "DIRECTOR",
+        "hrs": "1.00",
+        "comp": 0,
+        "other_comp": 0
+      }
+    ],
+    "sched_d": {
+      "LandGrp": {
+        "cost_other": 1762628,
+        "cost_inv": 0,
+        "depr": 0,
+        "book": 1762628
+      },
+      "OtherLandBuildingsGrp": {
+        "cost_other": 3126240,
+        "cost_inv": 0,
+        "depr": 1514439,
+        "book": 1611801
+      },
+      "total_book_lbe": 3374429,
+      "other_liab": [
+        {
+          "desc": "DEPOSITS RENTAL",
+          "amt": 500
+        },
+        {
+          "desc": "ACCRUED SALES TAX",
+          "amt": 18
+        }
+      ],
+      "other_assets": [
+        {
+          "desc": "4020 SARASOTA CREW",
+          "amt": 326177
+        },
+        {
+          "desc": "4030 SARASTOA CREW",
+          "amt": 152884
+        },
+        {
+          "desc": "OTHER ASSETS",
+          "amt": 7600
+        },
+        {
+          "desc": "DEPOSITS",
+          "amt": 2790
+        },
+        {
+          "desc": "UNDEPOSITED FUNDS",
+          "amt": 700
+        },
+        {
+          "desc": "ROUNDING",
+          "amt": -6
+        }
+      ],
+      "endowment_boy": 0,
+      "endowment_eoy": 0
+    },
+    "sched_o": [
+      {
+        "ref": "FORM 990 - ORGANIZATION'S MISSION",
+        "txt": "THE ORGANIZATIONS MISSION IS TO PROVIDE A POSITIVE, DEVELOPMENTAL AND COMPETITIVE ROWING EXPERIENCE FOR YOUTH IN SARASOTA, FL AND TO USE THE SPORT OF ROWING TO PROMOTE A STRONG CHARACTER, INTEGRITY, POSITIVE SELF- CONCEPT, AND HEALTHFUL LIFESTYLE AMONG ITS STUDENT ATHLETES."
+      },
+      {
+        "ref": "FORM 990, PAGE 6, PART VI, LINE 11B",
+        "txt": "FORM 990 IS PROVIDED TO THE FINANCE COMMITTEE AND THE BOARD OF DIRECTORS REVIEW AND DISCUSSION PRIOR TO IT'S FILING."
+      },
+      {
+        "ref": "FORM 990, PAGE 6, PART VI, LINE 12C",
+        "txt": "THE BOARD OF DIRECTORS REQUIRES EACH MEMBER TO DISCLOSE CONFLICTS OF INTEREST WITH THE MEMBERSHIP. EACH MEMBER HAS READ AND AGREED TO THE TERMS OF THE ORGANIZATIONS CONFLICT OF INTEREST POLICY."
+      },
+      {
+        "ref": "FORM 990, PAGE 6, PART VI, LINE 15A",
+        "txt": "BOARD OF DIRECTORS DELIBERATION AND REVIEW OF CONTRACT BEFORE APPROVAL. THE BOARD ALSO USES DATA TO COMPARE COMPENSATION PACKAGES OF SIMILAR NON- PROFIT ORGANIZATIONS."
+      },
+      {
+        "ref": "FORM 990, PAGE 6, PART VI, LINE 19",
+        "txt": "THE ORGANIZATIONS GOVERNING DOCUMENTS AND FINANCIAL STATEMENTS ARE AVAILABLE THROUGH VARIOUS FEDERAL AND STATE FILINGS AND THEIR PUBLIC INFORMATION LAWS. FINANCIAL STATEMENTS ARE ALSO POSTED TO THE ORGANIZATIONS WEBSITE. PAPER COPIES MAY BE REQUESTED IN WRITING FROM ADMINISTRATIVE OFFICE LOCATED AT 343 PALMETTO AVE, OSPREY, FL 34229."
+      },
+      {
+        "ref": "FORM 990, PART IX, LINE 24E",
+        "txt": "EQUIPMENT MAINTENANCE 46,345 0 0 REGATTA ENTRY FEES 41,721 0 0 CREDIT CARD FEES AND BANK 37,264 0 0 COMPUTER SERVICES 16,293 0 0 VEHICLE FUEL 14,115 0 0 VEHICLE MAINTENANCE 12,900 0 0 TELEPHONE 8,170 1,676 628 LAWN/BUG CONTROL 8,800 0 0 LAUNCH GAS 7,711 0 0 BOOKS, SUBSCRIPTIONS, REF 7,496 0 0 EQUIPMENT RENTAL 7,492 0 0 PAYROLL SERVICE FEES 3,984 817 306 MEMBERSHIP DUES 4,875 0 0 JANITORIAL 3,385 694 260 AMORTIZATION OF LOAN COST 3,351 0 0 SCHOOL BUS PROGRAM 2,183 0 0 SALES TAX 1,213 0 0 ORGANIZATIONAL COSTS 0 563 0 REAL ESTATE TAXES -1,430 -293 -110 TOTAL 225,868 3,457 1,084"
+      },
+      {
+        "ref": "FORM 990, PART XI, LINE 9",
+        "txt": "CHANGE IN DISCOUNT ON PLEDGES 0 COST OF INVENTORY 0 SPECIAL EVENT EXPENSES 0 COST OF SALES 0 SPECIAL EVENT EXPENSE 0"
+      }
+    ],
+    "sched_g": [
+      {
+        "e1": "BANQUET",
+        "e1_gross": 16530,
+        "e1_contrib": 0,
+        "e1_rev": 16530,
+        "e2": null,
+        "e2_gross": 0,
+        "e2_contrib": 0,
+        "e2_rev": 0,
+        "tot_gross": 16530,
+        "tot_contrib": 0,
+        "tot_rev": 16530,
+        "tot_exp": 20316,
+        "net": -3786
+      }
+    ]
+  },
+  "FY2024": {
+    "info": {
+      "tax_period_begin": "2023-08-01",
+      "tax_period_end": "2024-07-31",
+      "return_ts": "2024-11-14T14:22:44-05:00",
+      "preparer_firm": "MILLER & MILLER PA CPA",
+      "preparer_name": "MARC A MILLER",
+      "officer_signer": "CASEY GALVANEK",
+      "officer_title": "CEO",
+      "schedules": [
+        "IRS990",
+        "IRS990ScheduleA",
+        "IRS990ScheduleB",
+        "IRS990ScheduleD",
+        "IRS990ScheduleG",
+        "IRS990ScheduleL",
+        "IRS990ScheduleO"
+      ]
+    },
+    "part1": {
+      "employees": 37,
+      "volunteers": 400,
+      "voting_members": 8,
+      "indep_voting_members": 8,
+      "py_rev": 1940825,
+      "cy_rev": 1777841,
+      "py_exp": 1989359,
+      "cy_exp": 1989006,
+      "py_net": -48534,
+      "cy_net": -211165,
+      "assets_boy": 4368324,
+      "assets_eoy": 4052409,
+      "liab_boy": 1909005,
+      "liab_eoy": 1804255,
+      "net_assets_boy": 2459319,
+      "net_assets_eoy": 2248154
+    },
+    "part8": {
+      "1a_federated": 0,
+      "1b_membership": 0,
+      "1c_fundraising": 0,
+      "1d_related": 0,
+      "1e_govt_grants": 0,
+      "1f_all_other_contrib": 180153,
+      "1g_noncash": 0,
+      "1h_total_contrib": 180153,
+      "2_program_items": [
+        {
+          "desc": "SCHOLARSHIPS/TUITION/DUES",
+          "code": "713990",
+          "amt": 837667
+        },
+        {
+          "desc": "ASSESSMENTS",
+          "code": "713990",
+          "amt": 716459
+        },
+        {
+          "desc": "EQUIPMENT RENTAL",
+          "code": null,
+          "amt": 35478
+        },
+        {
+          "desc": "PROGRAM SERVICE FEES",
+          "code": null,
+          "amt": 19905
+        },
+        {
+          "desc": "SCHOOL BUS PROGRAM",
+          "code": null,
+          "amt": 9330
+        }
+      ],
+      "2g_total_program": 1627669,
+      "3_invest_income": 0,
+      "6a_gross_rents_real": 0,
+      "6b_rental_exp_real": 0,
+      "6c_net_rental_real": 0,
+      "6d_net_rental_total": 0,
+      "7a_gross_sales_sec": 0,
+      "7a_gross_sales_other": 0,
+      "7b_cost_other": 0,
+      "7c_gain_other": 0,
+      "7d_net_gain_sales": 0,
+      "8a_gross_fundraising": 0,
+      "8b_direct_fundraising": 30221,
+      "8c_net_fundraising": -13101,
+      "10a_gross_inventory": 17701,
+      "10b_cogs": 36625,
+      "10c_net_inventory": -18924,
+      "11_other_rev_items": [
+        {
+          "desc": "MISCELLANEOUS",
+          "code": null,
+          "amt": 2044
+        }
+      ],
+      "11e_total_other_rev": 2044,
+      "12_total_rev": 1777841
+    },
+    "part9": {
+      "5_comp_officers": {
+        "total": 135000,
+        "prog": 105300,
+        "mgmt": 21600,
+        "fund": 8100
+      },
+      "7_other_salaries": {
+        "total": 435394,
+        "prog": 339607,
+        "mgmt": 69663,
+        "fund": 26124
+      },
+      "9_other_emp_ben": {
+        "total": 89081,
+        "prog": 69483,
+        "mgmt": 14253,
+        "fund": 5345
+      },
+      "10_payroll_taxes": {
+        "total": 105927,
+        "prog": 82623,
+        "mgmt": 16948,
+        "fund": 6356
+      },
+      "11b_fees_legal": {
+        "total": 7392,
+        "prog": 7392,
+        "mgmt": 0,
+        "fund": 0
+      },
+      "11c_fees_acct": {
+        "total": 2125,
+        "prog": 2125,
+        "mgmt": 0,
+        "fund": 0
+      },
+      "11g_fees_other": {
+        "total": 13833,
+        "prog": 13634,
+        "mgmt": 0,
+        "fund": 199
+      },
+      "12_advertising": {
+        "total": 22822,
+        "prog": 22822,
+        "mgmt": 0,
+        "fund": 0
+      },
+      "13_office": {
+        "total": 6438,
+        "prog": 5340,
+        "mgmt": 1098,
+        "fund": 0
+      },
+      "16_occupancy": {
+        "total": 60821,
+        "prog": 47440,
+        "mgmt": 9732,
+        "fund": 3649
+      },
+      "17_travel": {
+        "total": 286570,
+        "prog": 286570,
+        "mgmt": 0,
+        "fund": 0
+      },
+      "20_interest": {
+        "total": 127214,
+        "prog": 127214,
+        "mgmt": 0,
+        "fund": 0
+      },
+      "22_depreciation": {
+        "total": 276923,
+        "prog": 276923,
+        "mgmt": 0,
+        "fund": 0
+      },
+      "23_insurance": {
+        "total": 35771,
+        "prog": 35771,
+        "mgmt": 0,
+        "fund": 0
+      },
+      "24_other_items": [
+        {
+          "desc": "PARTS TOOLS AND SUPPLIES",
+          "total": 106645,
+          "prog": 106645,
+          "mgmt": 0,
+          "fund": 0
+        },
+        {
+          "desc": "BAD DEBTS",
+          "total": 81988,
+          "prog": 81988,
+          "mgmt": 0,
+          "fund": 0
+        },
+        {
+          "desc": "CREDIT CARD FEES AND BANK",
+          "total": 74183,
+          "prog": 74183,
+          "mgmt": 0,
+          "fund": 0
+        },
+        {
+          "desc": "EQUIPMENT MAINTENANCE",
+          "total": 28009,
+          "prog": 28009,
+          "mgmt": 0,
+          "fund": 0
+        }
+      ],
+      "24e_all_other": {
+        "total": 92870,
+        "prog": 88372,
+        "mgmt": 3271,
+        "fund": 1227
+      },
+      "25_total": {
+        "total": 1989006,
+        "prog": 1801441,
+        "mgmt": 136565,
+        "fund": 51000
+      }
+    },
+    "part10": {
+      "10a_lbe_cost": 5168912,
+      "10b_lbe_accum_depr": 1791362,
+      "1_cash_non_int": {
+        "boy": 351786,
+        "eoy": 118689
+      },
+      "3_pledges_rec": {
+        "boy": 81988,
+        "eoy": 0
+      },
+      "8_inventories": {
+        "boy": 55411,
+        "eoy": 50047
+      },
+      "10c_lbe_net": {
+        "boy": 3374429,
+        "eoy": 3377550
+      },
+      "15_other_assets": {
+        "boy": 490145,
+        "eoy": 490151
+      },
+      "16_total_assets": {
+        "boy": 4368324,
+        "eoy": 4052409
+      },
+      "17_ap_accrued": {
+        "boy": 224291,
+        "eoy": 243755
+      },
+      "19_deferred_rev": {
+        "boy": 29565,
+        "eoy": 0
+      },
+      "23_secured_mortgages": {
+        "boy": 1654631,
+        "eoy": 1550000
+      },
+      "24_unsecured_notes": {
+        "boy": 0,
+        "eoy": 10000
+      },
+      "25_other_liab": {
+        "boy": 518,
+        "eoy": 500
+      },
+      "26_total_liab": {
+        "boy": 1909005,
+        "eoy": 1804255
+      },
+      "27_na_without_restr": {
+        "boy": 2459319,
+        "eoy": 2248154
+      },
+      "32_total_na": {
+        "boy": 2459319,
+        "eoy": 2248154
+      },
+      "33_total_liab_na": {
+        "boy": 4368324,
+        "eoy": 4052409
+      }
+    },
+    "part11": {
+      "1_total_rev": 0,
+      "2_total_exp": 0,
+      "3_rev_less_exp": 0,
+      "4_na_boy": 2459319,
+      "5_net_unrealized_inv": 0,
+      "6_donated_services": 0,
+      "7_invest_exp": 0,
+      "8_prior_period_adj": 0,
+      "9_other_changes_na": 0,
+      "10_na_eoy": 2248154
+    },
+    "part6_12": {
+      "acct_method_cash": false,
+      "acct_method_accrual": true,
+      "acct_method_other": null,
+      "compiled_or_reviewed": "false",
+      "audited": "false",
+      "audit_committee": null,
+      "conflict_policy": "true",
+      "whistleblower_policy": "true",
+      "doc_retention_policy": "true",
+      "comp_process_ceo": "true",
+      "comp_process_other": "false",
+      "form990_provided_to_board": "false",
+      "minutes_board": null,
+      "minutes_committee": null,
+      "material_diversion": "false",
+      "family_or_biz_rel": "false",
+      "books_in_care_of": "CASEY GALVANEK"
+    },
+    "part7": [
+      {
+        "name": "CASEY GALVANEK",
+        "title": "CEO",
+        "hrs": "40.00",
+        "comp": 135000,
+        "other_comp": 0
+      },
+      {
+        "name": "DAN DELEO",
+        "title": "DIRECTOR",
+        "hrs": "1.00",
+        "comp": 0,
+        "other_comp": 0
+      },
+      {
+        "name": "JIM DENIRO",
+        "title": "TREASURER",
+        "hrs": "1.00",
+        "comp": 0,
+        "other_comp": 0
+      },
+      {
+        "name": "ROY DUPUIS",
+        "title": "VICE CHAIRMA",
+        "hrs": "1.00",
+        "comp": 0,
+        "other_comp": 0
+      },
+      {
+        "name": "EVE GOLDBERG",
+        "title": "CHAIRMAN",
+        "hrs": "1.00",
+        "comp": 0,
+        "other_comp": 0
+      },
+      {
+        "name": "SUSAN KONECNY",
+        "title": "SECRETARY",
+        "hrs": "1.00",
+        "comp": 0,
+        "other_comp": 0
+      },
+      {
+        "name": "SUSIE PELTON",
+        "title": "DIRECTOR",
+        "hrs": "1.00",
+        "comp": 0,
+        "other_comp": 0
+      },
+      {
+        "name": "KIM SEYER",
+        "title": "DIRECTOR",
+        "hrs": "1.00",
+        "comp": 0,
+        "other_comp": 0
+      }
+    ],
+    "sched_d": {
+      "LandGrp": {
+        "cost_other": 1762628,
+        "cost_inv": 0,
+        "depr": 0,
+        "book": 1762628
+      },
+      "OtherLandBuildingsGrp": {
+        "cost_other": 3406284,
+        "cost_inv": 0,
+        "depr": 1791362,
+        "book": 1614922
+      },
+      "total_book_lbe": 3377550,
+      "other_liab": [
+        {
+          "desc": "DEPOSITS RENTAL",
+          "amt": 500
+        }
+      ],
+      "other_assets": [
+        {
+          "desc": "4020 SARASOTA CREW",
+          "amt": 326177
+        },
+        {
+          "desc": "4030 SARASTOA CREW",
+          "amt": 152884
+        },
+        {
+          "desc": "CIP NEW PROJECT",
+          "amt": 7600
+        },
+        {
+          "desc": "DEPOSITS",
+          "amt": 2790
+        },
+        {
+          "desc": "UNDEPOSITED FUNDS",
+          "amt": 700
+        }
+      ],
+      "endowment_boy": 0,
+      "endowment_eoy": 0
+    },
+    "sched_o": [
+      {
+        "ref": "FORM 990 - ORGANIZATION'S MISSION",
+        "txt": "THE ORGANIZATIONS MISSION IS TO PROVIDE A POSITIVE, DEVELOPMENTAL AND COMPETITIVE ROWING EXPERIENCE FOR YOUTH IN SARASOTA, FL AND TO USE THE SPORT OF ROWING TO PROMOTE A STRONG CHARACTER, INTEGRITY, POSITIVE SELF- CONCEPT, AND HEALTHFUL LIFESTYLE AMONG ITS STUDENT ATHLETES."
+      },
+      {
+        "ref": "FORM 990, PAGE 6, PART VI, LINE 11B",
+        "txt": "FORM 990 IS PROVIDED TO THE FINANCE COMMITTEE AND THE BOARD OF DIRECTORS REVIEW AND DISCUSSION PRIOR TO IT'S FILING."
+      },
+      {
+        "ref": "FORM 990, PAGE 6, PART VI, LINE 12C",
+        "txt": "THE BOARD OF DIRECTORS REQUIRES EACH MEMBER TO DISCLOSE CONFLICTS OF INTEREST WITH THE MEMBERSHIP. EACH MEMBER HAS READ AND AGREED TO THE TERMS OF THE ORGANIZATIONS CONFLICT OF INTEREST POLICY."
+      },
+      {
+        "ref": "FORM 990, PAGE 6, PART VI, LINE 15A",
+        "txt": "BOARD OF DIRECTORS DELIBERATION AND REVIEW OF CONTRACT BEFORE APPROVAL. THE BOARD ALSO USES DATA TO COMPARE COMPENSATION PACKAGES OF SIMILAR NON- PROFIT ORGANIZATIONS."
+      },
+      {
+        "ref": "FORM 990, PAGE 6, PART VI, LINE 19",
+        "txt": "THE ORGANIZATIONS GOVERNING DOCUMENTS AND FINANCIAL STATEMENTS ARE AVAILABLE THROUGH VARIOUS FEDERAL AND STATE FILINGS AND THEIR PUBLIC INFORMATION LAWS. FINANCIAL STATEMENTS ARE ALSO POSTED TO THE ORGANIZATIONS WEBSITE. PAPER COPIES MAY BE REQUESTED IN WRITING FROM ADMINISTRATIVE OFFICE LOCATED AT 343 PALMETTO AVE, OSPREY, FL 34229."
+      },
+      {
+        "ref": "FORM 990, PART XI, LINE 9",
+        "txt": "CHANGE IN DISCOUNT ON PLEDGES 0 COST OF INVENTORY 0 SPECIAL EVENT EXPENSES 0 COST OF SALES 0 SPECIAL EVENT EXPENSE 0"
+      }
+    ],
+    "sched_g": [
+      {
+        "e1": "BANQUET",
+        "e1_gross": 17120,
+        "e1_contrib": 0,
+        "e1_rev": 17120,
+        "e2": null,
+        "e2_gross": 0,
+        "e2_contrib": 0,
+        "e2_rev": 0,
+        "tot_gross": 17120,
+        "tot_contrib": 0,
+        "tot_rev": 17120,
+        "tot_exp": 30221,
+        "net": -13101
+      }
+    ]
+  },
+  "FY2025": {
+    "info": {
+      "tax_period_begin": "2024-08-01",
+      "tax_period_end": "2025-07-31",
+      "return_ts": "2026-05-29T10:11:52-04:00",
+      "preparer_firm": "MILLER & MILLER PA CPA",
+      "preparer_name": "MARC A MILLER",
+      "officer_signer": "CASEY GALVANEK",
+      "officer_title": "CEO",
+      "schedules": [
+        "IRS990",
+        "IRS990ScheduleA",
+        "IRS990ScheduleB",
+        "IRS990ScheduleD",
+        "IRS990ScheduleG",
+        "IRS990ScheduleO"
+      ]
+    },
+    "part1": {
+      "employees": 44,
+      "volunteers": 400,
+      "voting_members": 8,
+      "indep_voting_members": 8,
+      "py_rev": 1777841,
+      "cy_rev": 2030648,
+      "py_exp": 1989006,
+      "cy_exp": 2091962,
+      "py_net": -211165,
+      "cy_net": -61314,
+      "assets_boy": 4052409,
+      "assets_eoy": 4002409,
+      "liab_boy": 1804255,
+      "liab_eoy": 1764697,
+      "net_assets_boy": 2248154,
+      "net_assets_eoy": 2237712
+    },
+    "part8": {
+      "1a_federated": 0,
+      "1b_membership": 0,
+      "1c_fundraising": 0,
+      "1d_related": 0,
+      "1e_govt_grants": 0,
+      "1f_all_other_contrib": 73653,
+      "1g_noncash": 12000,
+      "1h_total_contrib": 73653,
+      "2_program_items": [
+        {
+          "desc": "SCHOLARSHIPS/TUITION/DUES",
+          "code": "713990",
+          "amt": 987520
+        },
+        {
+          "desc": "ASSESSMENTS",
+          "code": "713990",
+          "amt": 664676
+        },
+        {
+          "desc": "SCHOOL BUS PROGRAM",
+          "code": null,
+          "amt": 14900
+        },
+        {
+          "desc": "PROGRAM SERVICE FEES",
+          "code": null,
+          "amt": 12925
+        },
+        {
+          "desc": "RACK SPACE RENTAL",
+          "code": null,
+          "amt": 7750
+        }
+      ],
+      "2g_total_program": 1689744,
+      "3_invest_income": 0,
+      "6a_gross_rents_real": 0,
+      "6b_rental_exp_real": 0,
+      "6c_net_rental_real": 0,
+      "6d_net_rental_total": 0,
+      "7a_gross_sales_sec": 0,
+      "7a_gross_sales_other": 0,
+      "7b_cost_other": 0,
+      "7c_gain_other": 0,
+      "7d_net_gain_sales": 0,
+      "8a_gross_fundraising": 0,
+      "8b_direct_fundraising": 24006,
+      "8c_net_fundraising": -7573,
+      "10a_gross_inventory": 12447,
+      "10b_cogs": 18313,
+      "10c_net_inventory": -5866,
+      "11_other_rev_items": [
+        {
+          "desc": null,
+          "code": null,
+          "amt": 212113
+        },
+        {
+          "desc": null,
+          "code": null,
+          "amt": 65477
+        },
+        {
+          "desc": null,
+          "code": null,
+          "amt": 3100
+        }
+      ],
+      "11e_total_other_rev": 280690,
+      "12_total_rev": 2030648
+    },
+    "part9": {
+      "7_other_salaries": {
+        "total": 550271,
+        "prog": 429212,
+        "mgmt": 88043,
+        "fund": 33016
+      },
+      "9_other_emp_ben": {
+        "total": 91728,
+        "prog": 71548,
+        "mgmt": 14677,
+        "fund": 5503
+      },
+      "10_payroll_taxes": {
+        "total": 143747,
+        "prog": 112122,
+        "mgmt": 23000,
+        "fund": 8625
+      },
+      "11b_fees_legal": {
+        "total": 1260,
+        "prog": 1260,
+        "mgmt": 0,
+        "fund": 0
+      },
+      "11c_fees_acct": {
+        "total": 13070,
+        "prog": 13070,
+        "mgmt": 0,
+        "fund": 0
+      },
+      "11g_fees_other": {
+        "total": 28706,
+        "prog": 28507,
+        "mgmt": 0,
+        "fund": 199
+      },
+      "12_advertising": {
+        "total": 26727,
+        "prog": 26727,
+        "mgmt": 0,
+        "fund": 0
+      },
+      "13_office": {
+        "total": 9072,
+        "prog": 2992,
+        "mgmt": 6080,
+        "fund": 0
+      },
+      "16_occupancy": {
+        "total": 55047,
+        "prog": 42936,
+        "mgmt": 8808,
+        "fund": 3303
+      },
+      "17_travel": {
+        "total": 399821,
+        "prog": 399821,
+        "mgmt": 0,
+        "fund": 0
+      },
+      "20_interest": {
+        "total": 175190,
+        "prog": 175190,
+        "mgmt": 0,
+        "fund": 0
+      },
+      "22_depreciation": {
+        "total": 293906,
+        "prog": 293906,
+        "mgmt": 0,
+        "fund": 0
+      },
+      "23_insurance": {
+        "total": 35160,
+        "prog": 35160,
+        "mgmt": 0,
+        "fund": 0
+      },
+      "24_other_items": [
+        {
+          "desc": "PARTS TOOLS AND SUPPLIES",
+          "total": 68316,
+          "prog": 68316,
+          "mgmt": 0,
+          "fund": 0
+        },
+        {
+          "desc": "CREDIT CARD FEES AND BANK",
+          "total": 45942,
+          "prog": 45942,
+          "mgmt": 0,
+          "fund": 0
+        },
+        {
+          "desc": "EQUIPMENT MAINTENANCE",
+          "total": 40926,
+          "prog": 40926,
+          "mgmt": 0,
+          "fund": 0
+        },
+        {
+          "desc": "UNIFORMS/POLOS/GIVEAWAYS",
+          "total": 36312,
+          "prog": 36312,
+          "mgmt": 0,
+          "fund": 0
+        }
+      ],
+      "24e_all_other": {
+        "total": 76761,
+        "prog": 71767,
+        "mgmt": 3632,
+        "fund": 1362
+      },
+      "25_total": {
+        "total": 2091962,
+        "prog": 1895714,
+        "mgmt": 144240,
+        "fund": 52008
+      }
+    },
+    "part10": {
+      "10a_lbe_cost": 5515905,
+      "10b_lbe_accum_depr": 2085267,
+      "1_cash_non_int": {
+        "boy": 118689,
+        "eoy": 170971
+      },
+      "8_inventories": {
+        "boy": 50047,
+        "eoy": 33711
+      },
+      "10c_lbe_net": {
+        "boy": 3377550,
+        "eoy": 3430638
+      },
+      "15_other_assets": {
+        "boy": 490151,
+        "eoy": 337267
+      },
+      "16_total_assets": {
+        "boy": 4052409,
+        "eoy": 4002409
+      },
+      "17_ap_accrued": {
+        "boy": 243755,
+        "eoy": 163270
+      },
+      "19_deferred_rev": {
+        "boy": 0,
+        "eoy": 50895
+      },
+      "23_secured_mortgages": {
+        "boy": 1550000,
+        "eoy": 1550000
+      },
+      "24_unsecured_notes": {
+        "boy": 10000,
+        "eoy": 0
+      },
+      "25_other_liab": {
+        "boy": 500,
+        "eoy": 532
+      },
+      "26_total_liab": {
+        "boy": 1804255,
+        "eoy": 1764697
+      },
+      "27_na_without_restr": {
+        "boy": 2248154,
+        "eoy": 2237712
+      },
+      "32_total_na": {
+        "boy": 2248154,
+        "eoy": 2237712
+      },
+      "33_total_liab_na": {
+        "boy": 4052409,
+        "eoy": 4002409
+      }
+    },
+    "part11": {
+      "1_total_rev": 0,
+      "2_total_exp": 0,
+      "3_rev_less_exp": 0,
+      "4_na_boy": 2248154,
+      "5_net_unrealized_inv": 0,
+      "6_donated_services": 0,
+      "7_invest_exp": 0,
+      "8_prior_period_adj": 50872,
+      "9_other_changes_na": 0,
+      "10_na_eoy": 2237712
+    },
+    "part6_12": {
+      "acct_method_cash": false,
+      "acct_method_accrual": true,
+      "acct_method_other": null,
+      "compiled_or_reviewed": "false",
+      "audited": "false",
+      "audit_committee": null,
+      "conflict_policy": "true",
+      "whistleblower_policy": "true",
+      "doc_retention_policy": "true",
+      "comp_process_ceo": "true",
+      "comp_process_other": "false",
+      "form990_provided_to_board": "false",
+      "minutes_board": null,
+      "minutes_committee": null,
+      "material_diversion": "false",
+      "family_or_biz_rel": "false",
+      "books_in_care_of": "CASEY GALVANEK"
+    },
+    "part7": [
+      {
+        "name": "CASEY GALVANEK",
+        "title": "CEO",
+        "hrs": "40.00",
+        "comp": 147500,
+        "other_comp": 0
+      },
+      {
+        "name": "DAN DELEO",
+        "title": "DIRECTOR",
+        "hrs": "2.00",
+        "comp": 0,
+        "other_comp": 0
+      },
+      {
+        "name": "JIM DENIRO",
+        "title": "TREASURER",
+        "hrs": "2.00",
+        "comp": 0,
+        "other_comp": 0
+      },
+      {
+        "name": "ROY DUPUIS",
+        "title": "VICE CHAIRMA",
+        "hrs": "2.00",
+        "comp": 0,
+        "other_comp": 0
+      },
+      {
+        "name": "EVE GOLDBERG",
+        "title": "CHAIRMAN",
+        "hrs": "2.00",
+        "comp": 0,
+        "other_comp": 0
+      },
+      {
+        "name": "SUSAN KONECNY",
+        "title": "SECRETARY",
+        "hrs": "2.00",
+        "comp": 0,
+        "other_comp": 0
+      },
+      {
+        "name": "SUSIE PELTON",
+        "title": "DIRECTOR",
+        "hrs": "2.00",
+        "comp": 0,
+        "other_comp": 0
+      },
+      {
+        "name": "KIM SEYER",
+        "title": "DIRECTOR",
+        "hrs": "2.00",
+        "comp": 0,
+        "other_comp": 0
+      }
+    ],
+    "sched_d": {
+      "LandGrp": {
+        "cost_other": 1762628,
+        "cost_inv": 0,
+        "depr": 0,
+        "book": 1762628
+      },
+      "OtherLandBuildingsGrp": {
+        "cost_other": 3753277,
+        "cost_inv": 0,
+        "depr": 2085267,
+        "book": 1668010
+      },
+      "total_book_lbe": 3430638,
+      "other_liab": [
+        {
+          "desc": "DEPOSITS RENTAL",
+          "amt": 500
+        },
+        {
+          "desc": "ACCRUED SALES TAX",
+          "amt": 32
+        }
+      ],
+      "other_assets": [
+        {
+          "desc": "4020 SARASOTA CREW - RENOVATING",
+          "amt": 326177
+        },
+        {
+          "desc": "CIP NEW PROJECT",
+          "amt": 7600
+        },
+        {
+          "desc": "DEPOSITS",
+          "amt": 2790
+        },
+        {
+          "desc": "UNDEPOSITED FUNDS",
+          "amt": 700
+        }
+      ],
+      "endowment_boy": 0,
+      "endowment_eoy": 0
+    },
+    "sched_o": [
+      {
+        "ref": "FORM 990 - ORGANIZATION'S MISSION",
+        "txt": "THE ORGANIZATIONS MISSION IS TO PROVIDE A POSITIVE, DEVELOPMENTAL AND COMPETITIVE ROWING EXPERIENCE FOR YOUTH IN SARASOTA, FL AND TO USE THE SPORT OF ROWING TO PROMOTE A STRONG CHARACTER, INTEGRITY, POSITIVE SELF- CONCEPT, AND HEALTHFUL LIFESTYLE AMONG ITS STUDENT ATHLETES."
+      },
+      {
+        "ref": "FORM 990, PAGE 6, PART VI, LINE 11B",
+        "txt": "FORM 990 IS PROVIDED TO THE FINANCE COMMITTEE AND THE BOARD OF DIRECTORS REVIEW AND DISCUSSION PRIOR TO IT'S FILING."
+      },
+      {
+        "ref": "FORM 990, PAGE 6, PART VI, LINE 12C",
+        "txt": "THE BOARD OF DIRECTORS REQUIRES EACH MEMBER TO DISCLOSE CONFLICTS OF INTEREST WITH THE MEMBERSHIP. EACH MEMBER HAS READ AND AGREED TO THE TERMS OF THE ORGANIZATIONS CONFLICT OF INTEREST POLICY."
+      },
+      {
+        "ref": "FORM 990, PAGE 6, PART VI, LINE 15A",
+        "txt": "BOARD OF DIRECTORS DELIBERATION AND REVIEW OF CONTRACT BEFORE APPROVAL. THE BOARD ALSO USES DATA TO COMPARE COMPENSATION PACKAGES OF SIMILAR NON- PROFIT ORGANIZATIONS."
+      },
+      {
+        "ref": "FORM 990, PAGE 6, PART VI, LINE 19",
+        "txt": "THE ORGANIZATIONS GOVERNING DOCUMENTS AND FINANCIAL STATEMENTS ARE AVAILABLE THROUGH VARIOUS FEDERAL AND STATE FILINGS AND THEIR PUBLIC INFORMATION LAWS. FINANCIAL STATEMENTS ARE ALSO POSTED TO THE ORGANIZATIONS WEBSITE. PAPER COPIES MAY BE REQUESTED IN WRITING FROM ADMINISTRATIVE OFFICE LOCATED AT 343 PALMETTO AVE, OSPREY, FL 34229."
+      },
+      {
+        "ref": "FORM 990, PART XI, LINE 9",
+        "txt": "CHANGE IN DISCOUNT ON PLEDGES 0 COST OF INVENTORY 0 SPECIAL EVENT EXPENSES 0 COST OF SALES 0 SPECIAL EVENT EXPENSE 0"
+      }
+    ],
+    "sched_g": [
+      {
+        "e1": "BANQUET",
+        "e1_gross": 12715,
+        "e1_contrib": 0,
+        "e1_rev": 12715,
+        "e2": null,
+        "e2_gross": 0,
+        "e2_contrib": 0,
+        "e2_rev": 0,
+        "tot_gross": 12715,
+        "tot_contrib": 0,
+        "tot_rev": 12715,
+        "tot_exp": 24006,
+        "net": -11291
+      }
+    ]
+  }
+}
