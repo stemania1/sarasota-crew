@@ -13,7 +13,6 @@ export const dynamic = "force-dynamic";
 export const metadata: Metadata = {
   title: { default: "Sarasota Crew", template: "%s · Sarasota Crew" },
   description: "Empowering Lives. One Rower At A Time. Youth and masters rowing in Osprey and at Nathan Benderson Park.",
-  icons: { icon: "/brand/logo.png" },
 };
 
 export default async function RootLayout({ children }: { children: React.ReactNode }) {
