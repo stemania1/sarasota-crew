@@ -1,0 +1,704 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Return xmlns="http://www.irs.gov/efile" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" returnVersion="2023v5.0">
+  <ReturnHeader binaryAttachmentCnt="0">
+    <ReturnTs>2024-11-14T14:22:44-05:00</ReturnTs>
+    <TaxPeriodEndDt>2024-07-31</TaxPeriodEndDt>
+    <PreparerFirmGrp>
+      <PreparerFirmEIN>831270393</PreparerFirmEIN>
+      <PreparerFirmName>
+        <BusinessNameLine1Txt>MILLER &amp; MILLER PA CPA</BusinessNameLine1Txt>
+      </PreparerFirmName>
+      <PreparerUSAddress>
+        <AddressLine1Txt>5660 MARQUESAS CIR</AddressLine1Txt>
+        <CityNm>SARASOTA</CityNm>
+        <StateAbbreviationCd>FL</StateAbbreviationCd>
+        <ZIPCd>34233</ZIPCd>
+      </PreparerUSAddress>
+    </PreparerFirmGrp>
+    <ReturnTypeCd>990</ReturnTypeCd>
+    <TaxPeriodBeginDt>2023-08-01</TaxPeriodBeginDt>
+    <Filer>
+      <EIN>010733041</EIN>
+      <BusinessName>
+        <BusinessNameLine1Txt>SARASOTA CREW INC</BusinessNameLine1Txt>
+      </BusinessName>
+      <BusinessNameControlTxt>SARA</BusinessNameControlTxt>
+      <PhoneNum>REDACTED</PhoneNum>
+      <USAddress>
+        <AddressLine1Txt>4000 SARASOTA CREW WAY</AddressLine1Txt>
+        <CityNm>OSPREY</CityNm>
+        <StateAbbreviationCd>FL</StateAbbreviationCd>
+        <ZIPCd>34229</ZIPCd>
+      </USAddress>
+    </Filer>
+    <BusinessOfficerGrp>
+      <PersonNm>CASEY GALVANEK</PersonNm>
+      <PersonTitleTxt>CEO</PersonTitleTxt>
+      <PhoneNum>REDACTED</PhoneNum>
+      <SignatureDt>2024-11-07</SignatureDt>
+      <DiscussWithPaidPreparerInd>true</DiscussWithPaidPreparerInd>
+    </BusinessOfficerGrp>
+    <IRSResponsiblePrtyInfoCurrInd>true</IRSResponsiblePrtyInfoCurrInd>
+    <PreparerPersonGrp>
+      <PreparerPersonNm>MARC A MILLER</PreparerPersonNm>
+      <PTIN>REDACTED</PTIN>
+      <PhoneNum>REDACTED</PhoneNum>
+      <PreparationDt>2024-11-11</PreparationDt>
+    </PreparerPersonGrp>
+    <TaxYr>2023</TaxYr>
+    <BuildTS>2024-10-15 13:58:12Z</BuildTS>
+  </ReturnHeader>
+  <ReturnData documentCnt="7">
+    <IRS990 documentId="RetDoc3" referenceDocumentId="RetDoc7">
+      <PrincipalOfficerNm>CASEY GALVANEK</PrincipalOfficerNm>
+      <USAddress>
+        <AddressLine1Txt>4000 SARASOTA CREW WAY</AddressLine1Txt>
+        <CityNm>OSPREY</CityNm>
+        <StateAbbreviationCd>FL</StateAbbreviationCd>
+        <ZIPCd>34229</ZIPCd>
+      </USAddress>
+      <GrossReceiptsAmt>1844687</GrossReceiptsAmt>
+      <GroupReturnForAffiliatesInd>false</GroupReturnForAffiliatesInd>
+      <Organization501c3Ind>X</Organization501c3Ind>
+      <WebsiteAddressTxt>SARASOTACREW.ORG</WebsiteAddressTxt>
+      <TypeOfOrganizationCorpInd>X</TypeOfOrganizationCorpInd>
+      <FormationYr>2002</FormationYr>
+      <LegalDomicileStateCd>FL</LegalDomicileStateCd>
+      <ActivityOrMissionDesc>THE ORGANZIATION'S MISSION IS TO PROVIDE A POSITIVE, DEVELOPMENTAL AND COMETITIVE ROWING EXPERIENCE FOR YOUTH IN SARASOTA, FL AND TO USE THE SPORT OF ROWING TO PROMOTE A STRONG CHARACTER, INTEGRITY, POSITIVE SELF-CONCEPT, AND HEALTHFUL LIFESTYLE AMONG ITS STUDENT ATHLETES.</ActivityOrMissionDesc>
+      <VotingMembersGoverningBodyCnt>8</VotingMembersGoverningBodyCnt>
+      <VotingMembersIndependentCnt>8</VotingMembersIndependentCnt>
+      <TotalEmployeeCnt>37</TotalEmployeeCnt>
+      <TotalVolunteersCnt>400</TotalVolunteersCnt>
+      <TotalGrossUBIAmt>0</TotalGrossUBIAmt>
+      <PYContributionsGrantsAmt>102640</PYContributionsGrantsAmt>
+      <CYContributionsGrantsAmt>180153</CYContributionsGrantsAmt>
+      <PYProgramServiceRevenueAmt>1719683</PYProgramServiceRevenueAmt>
+      <CYProgramServiceRevenueAmt>1627669</CYProgramServiceRevenueAmt>
+      <PYInvestmentIncomeAmt>147252</PYInvestmentIncomeAmt>
+      <CYInvestmentIncomeAmt>0</CYInvestmentIncomeAmt>
+      <PYOtherRevenueAmt>-28750</PYOtherRevenueAmt>
+      <CYOtherRevenueAmt>-29981</CYOtherRevenueAmt>
+      <PYTotalRevenueAmt>1940825</PYTotalRevenueAmt>
+      <CYTotalRevenueAmt>1777841</CYTotalRevenueAmt>
+      <CYGrantsAndSimilarPaidAmt>0</CYGrantsAndSimilarPaidAmt>
+      <CYBenefitsPaidToMembersAmt>0</CYBenefitsPaidToMembersAmt>
+      <PYSalariesCompEmpBnftPaidAmt>607664</PYSalariesCompEmpBnftPaidAmt>
+      <CYSalariesCompEmpBnftPaidAmt>765402</CYSalariesCompEmpBnftPaidAmt>
+      <CYTotalProfFndrsngExpnsAmt>0</CYTotalProfFndrsngExpnsAmt>
+      <CYTotalFundraisingExpenseAmt>51000</CYTotalFundraisingExpenseAmt>
+      <PYOtherExpensesAmt>1381695</PYOtherExpensesAmt>
+      <CYOtherExpensesAmt>1223604</CYOtherExpensesAmt>
+      <PYTotalExpensesAmt>1989359</PYTotalExpensesAmt>
+      <CYTotalExpensesAmt>1989006</CYTotalExpensesAmt>
+      <PYRevenuesLessExpensesAmt>-48534</PYRevenuesLessExpensesAmt>
+      <CYRevenuesLessExpensesAmt>-211165</CYRevenuesLessExpensesAmt>
+      <TotalAssetsBOYAmt>4368324</TotalAssetsBOYAmt>
+      <TotalAssetsEOYAmt>4052409</TotalAssetsEOYAmt>
+      <TotalLiabilitiesBOYAmt>1909005</TotalLiabilitiesBOYAmt>
+      <TotalLiabilitiesEOYAmt>1804255</TotalLiabilitiesEOYAmt>
+      <NetAssetsOrFundBalancesBOYAmt>2459319</NetAssetsOrFundBalancesBOYAmt>
+      <NetAssetsOrFundBalancesEOYAmt>2248154</NetAssetsOrFundBalancesEOYAmt>
+      <InfoInScheduleOPartIIIInd>X</InfoInScheduleOPartIIIInd>
+      <MissionDesc>THE ORGANIZATIONS MISSION IS TO PROVIDE A POSITIVE, DEVELOPMENTAL AND COMPETITIVE ROWING EXPERIENCE FOR YOUTH IN SARASOTA, FL AND TO USE THE SPORT OF ROWING TO PROMOTE A STRONG CHARACTER, INTEGRITY, POSITIVE SELF- CONCEPT, AND HEALTHFUL LIFESTYLE AMONG ITS STUDENT ATHLETES.</MissionDesc>
+      <SignificantNewProgramSrvcInd>false</SignificantNewProgramSrvcInd>
+      <SignificantChangeInd>false</SignificantChangeInd>
+      <ExpenseAmt>1514871</ExpenseAmt>
+      <RevenueAmt>1627669</RevenueAmt>
+      <Desc>THE YOUTH ROWING PROGRAM PROVIDES A POSITIVE, DEVELOPMENTAL AND COMPETITIVE ROWING EXPERIENCE FOR YOUTH IN SARASOTA, FL AND USES THE SPORT OF ROWING TO PROMOTE A STRONG CHARACTER, INTEGRITY, POSITIVE SELF-CONCEPT AND HEALTHFUL LIFESTYLE AMONG ITS STUDENT ATHLETES.</Desc>
+      <ProgSrvcAccomActy2Grp>
+        <ExpenseAmt>286570</ExpenseAmt>
+        <Desc>THE REGATTA PROGRAM, WHICH INCLUDES SUMMER PROGRAMMING, CAMPS, AND CLINICS, PROVIDES A POSITIVE DEVELOPMENTAL AND COMPETITIVE ROWING EXPERINCE FOR YOUTH IN SARASOTA, FL AND USES THE SPORT OF ROWING TO PROMOTE A STRONG CHARACTER, INTEGRITY, POSITIVE SELF-CONCEPT, AND HEALTHFUL LIFESTYLE AMONG ITS STUDENT ACTIVIITES.</Desc>
+      </ProgSrvcAccomActy2Grp>
+      <ProgSrvcAccomActy3Grp>
+        <Desc>ORGANIZATION HOLDS AN ANNUAL BANQUET AND OTHER PROGRAM RELATED EVENTS DURING THE YEAR.</Desc>
+      </ProgSrvcAccomActy3Grp>
+      <TotalProgramServiceExpensesAmt>1801441</TotalProgramServiceExpensesAmt>
+      <DescribedInSection501c3Ind referenceDocumentId="RetDoc8">true</DescribedInSection501c3Ind>
+      <ScheduleBRequiredInd referenceDocumentId="RetDoc1">true</ScheduleBRequiredInd>
+      <PoliticalCampaignActyInd>false</PoliticalCampaignActyInd>
+      <LobbyingActivitiesInd>false</LobbyingActivitiesInd>
+      <SubjectToProxyTaxInd>false</SubjectToProxyTaxInd>
+      <DonorAdvisedFundInd referenceDocumentId="RetDoc4">false</DonorAdvisedFundInd>
+      <ConservationEasementsInd referenceDocumentId="RetDoc4">false</ConservationEasementsInd>
+      <CollectionsOfArtInd referenceDocumentId="RetDoc4">false</CollectionsOfArtInd>
+      <CreditCounselingInd referenceDocumentId="RetDoc4">false</CreditCounselingInd>
+      <DonorRstrOrQuasiEndowmentsInd referenceDocumentId="RetDoc4">false</DonorRstrOrQuasiEndowmentsInd>
+      <ReportLandBuildingEquipmentInd referenceDocumentId="RetDoc4">true</ReportLandBuildingEquipmentInd>
+      <ReportInvestmentsOtherSecInd referenceDocumentId="RetDoc4">false</ReportInvestmentsOtherSecInd>
+      <ReportProgramRelatedInvstInd referenceDocumentId="RetDoc4">false</ReportProgramRelatedInvstInd>
+      <ReportOtherAssetsInd referenceDocumentId="RetDoc4">true</ReportOtherAssetsInd>
+      <ReportOtherLiabilitiesInd referenceDocumentId="RetDoc4">true</ReportOtherLiabilitiesInd>
+      <IncludeFIN48FootnoteInd referenceDocumentId="RetDoc4">false</IncludeFIN48FootnoteInd>
+      <IndependentAuditFinclStmtInd referenceDocumentId="RetDoc4">true</IndependentAuditFinclStmtInd>
+      <ConsolidatedAuditFinclStmtInd referenceDocumentId="RetDoc4">false</ConsolidatedAuditFinclStmtInd>
+      <SchoolOperatingInd>false</SchoolOperatingInd>
+      <ForeignOfficeInd>false</ForeignOfficeInd>
+      <ForeignActivitiesInd>false</ForeignActivitiesInd>
+      <MoreThan5000KToOrgInd>false</MoreThan5000KToOrgInd>
+      <MoreThan5000KToIndividualsInd>false</MoreThan5000KToIndividualsInd>
+      <ProfessionalFundraisingInd referenceDocumentId="RetDoc5">false</ProfessionalFundraisingInd>
+      <FundraisingActivitiesInd referenceDocumentId="RetDoc5">true</FundraisingActivitiesInd>
+      <GamingActivitiesInd referenceDocumentId="RetDoc5">false</GamingActivitiesInd>
+      <OperateHospitalInd>false</OperateHospitalInd>
+      <GrantsToOrganizationsInd>false</GrantsToOrganizationsInd>
+      <GrantsToIndividualsInd>false</GrantsToIndividualsInd>
+      <ScheduleJRequiredInd>false</ScheduleJRequiredInd>
+      <TaxExemptBondsInd>false</TaxExemptBondsInd>
+      <EngagedInExcessBenefitTransInd referenceDocumentId="RetDoc6">false</EngagedInExcessBenefitTransInd>
+      <PYExcessBenefitTransInd referenceDocumentId="RetDoc6">false</PYExcessBenefitTransInd>
+      <LoanOutstandingInd referenceDocumentId="RetDoc6">false</LoanOutstandingInd>
+      <GrantToRelatedPersonInd referenceDocumentId="RetDoc6">false</GrantToRelatedPersonInd>
+      <BusinessRlnWithOrgMemInd referenceDocumentId="RetDoc6">true</BusinessRlnWithOrgMemInd>
+      <BusinessRlnWithFamMemInd referenceDocumentId="RetDoc6">false</BusinessRlnWithFamMemInd>
+      <BusinessRlnWith35CtrlEntInd referenceDocumentId="RetDoc6">true</BusinessRlnWith35CtrlEntInd>
+      <DeductibleNonCashContriInd>false</DeductibleNonCashContriInd>
+      <DeductibleArtContributionInd>false</DeductibleArtContributionInd>
+      <TerminateOperationsInd>false</TerminateOperationsInd>
+      <PartialLiquidationInd>false</PartialLiquidationInd>
+      <DisregardedEntityInd>false</DisregardedEntityInd>
+      <RelatedEntityInd>false</RelatedEntityInd>
+      <RelatedOrganizationCtrlEntInd>false</RelatedOrganizationCtrlEntInd>
+      <TrnsfrExmptNonChrtblRltdOrgInd>false</TrnsfrExmptNonChrtblRltdOrgInd>
+      <ActivitiesConductedPrtshpInd>false</ActivitiesConductedPrtshpInd>
+      <ScheduleORequiredInd>true</ScheduleORequiredInd>
+      <IRPDocumentCnt>3</IRPDocumentCnt>
+      <IRPDocumentW2GCnt>0</IRPDocumentW2GCnt>
+      <EmployeeCnt>37</EmployeeCnt>
+      <EmploymentTaxReturnsFiledInd>true</EmploymentTaxReturnsFiledInd>
+      <UnrelatedBusIncmOverLimitInd>false</UnrelatedBusIncmOverLimitInd>
+      <ForeignFinancialAccountInd>false</ForeignFinancialAccountInd>
+      <ProhibitedTaxShelterTransInd>false</ProhibitedTaxShelterTransInd>
+      <TaxablePartyNotificationInd>false</TaxablePartyNotificationInd>
+      <NondeductibleContributionsInd>false</NondeductibleContributionsInd>
+      <IndoorTanningServicesInd>false</IndoorTanningServicesInd>
+      <SubjToTaxRmnrtnExPrchtPymtInd>false</SubjToTaxRmnrtnExPrchtPymtInd>
+      <SubjectToExcsTaxNetInvstIncInd>false</SubjectToExcsTaxNetInvstIncInd>
+      <InfoInScheduleOPartVIInd>X</InfoInScheduleOPartVIInd>
+      <GoverningBodyVotingMembersCnt>8</GoverningBodyVotingMembersCnt>
+      <IndependentVotingMemberCnt>8</IndependentVotingMemberCnt>
+      <FamilyOrBusinessRlnInd>false</FamilyOrBusinessRlnInd>
+      <DelegationOfMgmtDutiesInd>false</DelegationOfMgmtDutiesInd>
+      <ChangeToOrgDocumentsInd>false</ChangeToOrgDocumentsInd>
+      <MaterialDiversionOrMisuseInd>false</MaterialDiversionOrMisuseInd>
+      <MembersOrStockholdersInd>false</MembersOrStockholdersInd>
+      <ElectionOfBoardMembersInd>false</ElectionOfBoardMembersInd>
+      <DecisionsSubjectToApprovaInd>false</DecisionsSubjectToApprovaInd>
+      <MinutesOfGoverningBodyInd>true</MinutesOfGoverningBodyInd>
+      <MinutesOfCommitteesInd>true</MinutesOfCommitteesInd>
+      <OfficerMailingAddressInd>false</OfficerMailingAddressInd>
+      <LocalChaptersInd>false</LocalChaptersInd>
+      <Form990ProvidedToGvrnBodyInd>false</Form990ProvidedToGvrnBodyInd>
+      <ConflictOfInterestPolicyInd>true</ConflictOfInterestPolicyInd>
+      <AnnualDisclosureCoveredPrsnInd>true</AnnualDisclosureCoveredPrsnInd>
+      <RegularMonitoringEnfrcInd>true</RegularMonitoringEnfrcInd>
+      <WhistleblowerPolicyInd>true</WhistleblowerPolicyInd>
+      <DocumentRetentionPolicyInd>true</DocumentRetentionPolicyInd>
+      <CompensationProcessCEOInd>true</CompensationProcessCEOInd>
+      <CompensationProcessOtherInd>false</CompensationProcessOtherInd>
+      <InvestmentInJointVentureInd>false</InvestmentInJointVentureInd>
+      <StatesWhereCopyOfReturnIsFldCd>FL</StatesWhereCopyOfReturnIsFldCd>
+      <OwnWebsiteInd>X</OwnWebsiteInd>
+      <OtherWebsiteInd>X</OtherWebsiteInd>
+      <UponRequestInd>X</UponRequestInd>
+      <BooksInCareOfDetail>
+        <PersonNm>CASEY GALVANEK</PersonNm>
+        <PhoneNum>REDACTED</PhoneNum>
+        <USAddress>
+          <AddressLine1Txt>4000 SARASOTA CREW WAY</AddressLine1Txt>
+          <CityNm>OSPREY</CityNm>
+          <StateAbbreviationCd>FL</StateAbbreviationCd>
+          <ZIPCd>34229</ZIPCd>
+        </USAddress>
+      </BooksInCareOfDetail>
+      <NoListedPersonsCompensatedInd>X</NoListedPersonsCompensatedInd>
+      <Form990PartVIISectionAGrp>
+        <PersonNm>CASEY GALVANEK</PersonNm>
+        <TitleTxt>CEO</TitleTxt>
+        <AverageHoursPerWeekRt>40.00</AverageHoursPerWeekRt>
+        <HighestCompensatedEmployeeInd>X</HighestCompensatedEmployeeInd>
+        <ReportableCompFromOrgAmt>135000</ReportableCompFromOrgAmt>
+        <ReportableCompFromRltdOrgAmt>0</ReportableCompFromRltdOrgAmt>
+        <OtherCompensationAmt>0</OtherCompensationAmt>
+      </Form990PartVIISectionAGrp>
+      <Form990PartVIISectionAGrp>
+        <PersonNm>DAN DELEO</PersonNm>
+        <TitleTxt>DIRECTOR</TitleTxt>
+        <AverageHoursPerWeekRt>1.00</AverageHoursPerWeekRt>
+        <IndividualTrusteeOrDirectorInd>X</IndividualTrusteeOrDirectorInd>
+        <ReportableCompFromOrgAmt>0</ReportableCompFromOrgAmt>
+        <ReportableCompFromRltdOrgAmt>0</ReportableCompFromRltdOrgAmt>
+        <OtherCompensationAmt>0</OtherCompensationAmt>
+      </Form990PartVIISectionAGrp>
+      <Form990PartVIISectionAGrp>
+        <PersonNm>JIM DENIRO</PersonNm>
+        <TitleTxt>TREASURER</TitleTxt>
+        <AverageHoursPerWeekRt>1.00</AverageHoursPerWeekRt>
+        <IndividualTrusteeOrDirectorInd>X</IndividualTrusteeOrDirectorInd>
+        <OfficerInd>X</OfficerInd>
+        <ReportableCompFromOrgAmt>0</ReportableCompFromOrgAmt>
+        <ReportableCompFromRltdOrgAmt>0</ReportableCompFromRltdOrgAmt>
+        <OtherCompensationAmt>0</OtherCompensationAmt>
+      </Form990PartVIISectionAGrp>
+      <Form990PartVIISectionAGrp>
+        <PersonNm>ROY DUPUIS</PersonNm>
+        <TitleTxt>VICE CHAIRMA</TitleTxt>
+        <AverageHoursPerWeekRt>1.00</AverageHoursPerWeekRt>
+        <IndividualTrusteeOrDirectorInd>X</IndividualTrusteeOrDirectorInd>
+        <OfficerInd>X</OfficerInd>
+        <ReportableCompFromOrgAmt>0</ReportableCompFromOrgAmt>
+        <ReportableCompFromRltdOrgAmt>0</ReportableCompFromRltdOrgAmt>
+        <OtherCompensationAmt>0</OtherCompensationAmt>
+      </Form990PartVIISectionAGrp>
+      <Form990PartVIISectionAGrp>
+        <PersonNm>EVE GOLDBERG</PersonNm>
+        <TitleTxt>CHAIRMAN</TitleTxt>
+        <AverageHoursPerWeekRt>1.00</AverageHoursPerWeekRt>
+        <IndividualTrusteeOrDirectorInd>X</IndividualTrusteeOrDirectorInd>
+        <OfficerInd>X</OfficerInd>
+        <ReportableCompFromOrgAmt>0</ReportableCompFromOrgAmt>
+        <ReportableCompFromRltdOrgAmt>0</ReportableCompFromRltdOrgAmt>
+        <OtherCompensationAmt>0</OtherCompensationAmt>
+      </Form990PartVIISectionAGrp>
+      <Form990PartVIISectionAGrp>
+        <PersonNm>SUSAN KONECNY</PersonNm>
+        <TitleTxt>SECRETARY</TitleTxt>
+        <AverageHoursPerWeekRt>1.00</AverageHoursPerWeekRt>
+        <IndividualTrusteeOrDirectorInd>X</IndividualTrusteeOrDirectorInd>
+        <OfficerInd>X</OfficerInd>
+        <ReportableCompFromOrgAmt>0</ReportableCompFromOrgAmt>
+        <ReportableCompFromRltdOrgAmt>0</ReportableCompFromRltdOrgAmt>
+        <OtherCompensationAmt>0</OtherCompensationAmt>
+      </Form990PartVIISectionAGrp>
+      <Form990PartVIISectionAGrp>
+        <PersonNm>SUSIE PELTON</PersonNm>
+        <TitleTxt>DIRECTOR</TitleTxt>
+        <AverageHoursPerWeekRt>1.00</AverageHoursPerWeekRt>
+        <IndividualTrusteeOrDirectorInd>X</IndividualTrusteeOrDirectorInd>
+        <ReportableCompFromOrgAmt>0</ReportableCompFromOrgAmt>
+        <ReportableCompFromRltdOrgAmt>0</ReportableCompFromRltdOrgAmt>
+        <OtherCompensationAmt>0</OtherCompensationAmt>
+      </Form990PartVIISectionAGrp>
+      <Form990PartVIISectionAGrp>
+        <PersonNm>KIM SEYER</PersonNm>
+        <TitleTxt>DIRECTOR</TitleTxt>
+        <AverageHoursPerWeekRt>1.00</AverageHoursPerWeekRt>
+        <IndividualTrusteeOrDirectorInd>X</IndividualTrusteeOrDirectorInd>
+        <ReportableCompFromOrgAmt>0</ReportableCompFromOrgAmt>
+        <ReportableCompFromRltdOrgAmt>0</ReportableCompFromRltdOrgAmt>
+        <OtherCompensationAmt>0</OtherCompensationAmt>
+      </Form990PartVIISectionAGrp>
+      <TotalReportableCompFromOrgAmt>135000</TotalReportableCompFromOrgAmt>
+      <IndivRcvdGreaterThan100KCnt>1</IndivRcvdGreaterThan100KCnt>
+      <FormerOfcrEmployeesListedInd>false</FormerOfcrEmployeesListedInd>
+      <TotalCompGreaterThan150KInd>false</TotalCompGreaterThan150KInd>
+      <CompensationFromOtherSrcsInd>false</CompensationFromOtherSrcsInd>
+      <AllOtherContributionsAmt>180153</AllOtherContributionsAmt>
+      <TotalContributionsAmt>180153</TotalContributionsAmt>
+      <ProgramServiceRevenueGrp>
+        <Desc>SCHOLARSHIPS/TUITION/DUES</Desc>
+        <BusinessCd>713990</BusinessCd>
+        <TotalRevenueColumnAmt>837667</TotalRevenueColumnAmt>
+        <RelatedOrExemptFuncIncomeAmt>837667</RelatedOrExemptFuncIncomeAmt>
+      </ProgramServiceRevenueGrp>
+      <ProgramServiceRevenueGrp>
+        <Desc>ASSESSMENTS</Desc>
+        <BusinessCd>713990</BusinessCd>
+        <TotalRevenueColumnAmt>716459</TotalRevenueColumnAmt>
+        <RelatedOrExemptFuncIncomeAmt>716459</RelatedOrExemptFuncIncomeAmt>
+      </ProgramServiceRevenueGrp>
+      <ProgramServiceRevenueGrp>
+        <Desc>EQUIPMENT RENTAL</Desc>
+        <TotalRevenueColumnAmt>35478</TotalRevenueColumnAmt>
+        <RelatedOrExemptFuncIncomeAmt>35478</RelatedOrExemptFuncIncomeAmt>
+      </ProgramServiceRevenueGrp>
+      <ProgramServiceRevenueGrp>
+        <Desc>PROGRAM SERVICE FEES</Desc>
+        <TotalRevenueColumnAmt>19905</TotalRevenueColumnAmt>
+        <RelatedOrExemptFuncIncomeAmt>19905</RelatedOrExemptFuncIncomeAmt>
+      </ProgramServiceRevenueGrp>
+      <ProgramServiceRevenueGrp>
+        <Desc>SCHOOL BUS PROGRAM</Desc>
+        <TotalRevenueColumnAmt>9330</TotalRevenueColumnAmt>
+        <RelatedOrExemptFuncIncomeAmt>9330</RelatedOrExemptFuncIncomeAmt>
+      </ProgramServiceRevenueGrp>
+      <TotalOthProgramServiceRevGrp>
+        <TotalRevenueColumnAmt>8830</TotalRevenueColumnAmt>
+        <RelatedOrExemptFuncIncomeAmt>8830</RelatedOrExemptFuncIncomeAmt>
+      </TotalOthProgramServiceRevGrp>
+      <TotalProgramServiceRevenueAmt>1627669</TotalProgramServiceRevenueAmt>
+      <FundraisingGrossIncomeAmt>17120</FundraisingGrossIncomeAmt>
+      <FundraisingDirectExpensesAmt>30221</FundraisingDirectExpensesAmt>
+      <NetIncmFromFundraisingEvtGrp>
+        <TotalRevenueColumnAmt>-13101</TotalRevenueColumnAmt>
+      </NetIncmFromFundraisingEvtGrp>
+      <GrossSalesOfInventoryAmt>17701</GrossSalesOfInventoryAmt>
+      <CostOfGoodsSoldAmt>36625</CostOfGoodsSoldAmt>
+      <NetIncomeOrLossGrp>
+        <TotalRevenueColumnAmt>-18924</TotalRevenueColumnAmt>
+        <RelatedOrExemptFuncIncomeAmt>-18924</RelatedOrExemptFuncIncomeAmt>
+      </NetIncomeOrLossGrp>
+      <OtherRevenueMiscGrp>
+        <Desc>MISCELLANEOUS</Desc>
+        <TotalRevenueColumnAmt>2044</TotalRevenueColumnAmt>
+        <RelatedOrExemptFuncIncomeAmt>2044</RelatedOrExemptFuncIncomeAmt>
+      </OtherRevenueMiscGrp>
+      <OtherRevenueTotalAmt>2044</OtherRevenueTotalAmt>
+      <TotalRevenueGrp>
+        <TotalRevenueColumnAmt>1777841</TotalRevenueColumnAmt>
+        <RelatedOrExemptFuncIncomeAmt>1610789</RelatedOrExemptFuncIncomeAmt>
+      </TotalRevenueGrp>
+      <CompCurrentOfcrDirectorsGrp>
+        <TotalAmt>135000</TotalAmt>
+        <ProgramServicesAmt>105300</ProgramServicesAmt>
+        <ManagementAndGeneralAmt>21600</ManagementAndGeneralAmt>
+        <FundraisingAmt>8100</FundraisingAmt>
+      </CompCurrentOfcrDirectorsGrp>
+      <OtherSalariesAndWagesGrp>
+        <TotalAmt>435394</TotalAmt>
+        <ProgramServicesAmt>339607</ProgramServicesAmt>
+        <ManagementAndGeneralAmt>69663</ManagementAndGeneralAmt>
+        <FundraisingAmt>26124</FundraisingAmt>
+      </OtherSalariesAndWagesGrp>
+      <OtherEmployeeBenefitsGrp>
+        <TotalAmt>89081</TotalAmt>
+        <ProgramServicesAmt>69483</ProgramServicesAmt>
+        <ManagementAndGeneralAmt>14253</ManagementAndGeneralAmt>
+        <FundraisingAmt>5345</FundraisingAmt>
+      </OtherEmployeeBenefitsGrp>
+      <PayrollTaxesGrp>
+        <TotalAmt>105927</TotalAmt>
+        <ProgramServicesAmt>82623</ProgramServicesAmt>
+        <ManagementAndGeneralAmt>16948</ManagementAndGeneralAmt>
+        <FundraisingAmt>6356</FundraisingAmt>
+      </PayrollTaxesGrp>
+      <FeesForServicesLegalGrp>
+        <TotalAmt>7392</TotalAmt>
+        <ProgramServicesAmt>7392</ProgramServicesAmt>
+      </FeesForServicesLegalGrp>
+      <FeesForServicesAccountingGrp>
+        <TotalAmt>2125</TotalAmt>
+        <ProgramServicesAmt>2125</ProgramServicesAmt>
+      </FeesForServicesAccountingGrp>
+      <FeesForServicesOtherGrp>
+        <TotalAmt>13833</TotalAmt>
+        <ProgramServicesAmt>13634</ProgramServicesAmt>
+        <FundraisingAmt>199</FundraisingAmt>
+      </FeesForServicesOtherGrp>
+      <AdvertisingGrp>
+        <TotalAmt>22822</TotalAmt>
+        <ProgramServicesAmt>22822</ProgramServicesAmt>
+      </AdvertisingGrp>
+      <OfficeExpensesGrp>
+        <TotalAmt>6438</TotalAmt>
+        <ProgramServicesAmt>5340</ProgramServicesAmt>
+        <ManagementAndGeneralAmt>1098</ManagementAndGeneralAmt>
+      </OfficeExpensesGrp>
+      <OccupancyGrp>
+        <TotalAmt>60821</TotalAmt>
+        <ProgramServicesAmt>47440</ProgramServicesAmt>
+        <ManagementAndGeneralAmt>9732</ManagementAndGeneralAmt>
+        <FundraisingAmt>3649</FundraisingAmt>
+      </OccupancyGrp>
+      <TravelGrp>
+        <TotalAmt>286570</TotalAmt>
+        <ProgramServicesAmt>286570</ProgramServicesAmt>
+      </TravelGrp>
+      <InterestGrp>
+        <TotalAmt>127214</TotalAmt>
+        <ProgramServicesAmt>127214</ProgramServicesAmt>
+      </InterestGrp>
+      <DepreciationDepletionGrp>
+        <TotalAmt>276923</TotalAmt>
+        <ProgramServicesAmt>276923</ProgramServicesAmt>
+      </DepreciationDepletionGrp>
+      <InsuranceGrp>
+        <TotalAmt>35771</TotalAmt>
+        <ProgramServicesAmt>35771</ProgramServicesAmt>
+      </InsuranceGrp>
+      <OtherExpensesGrp>
+        <Desc>PARTS TOOLS AND SUPPLIES</Desc>
+        <TotalAmt>106645</TotalAmt>
+        <ProgramServicesAmt>106645</ProgramServicesAmt>
+      </OtherExpensesGrp>
+      <OtherExpensesGrp>
+        <Desc>BAD DEBTS</Desc>
+        <TotalAmt>81988</TotalAmt>
+        <ProgramServicesAmt>81988</ProgramServicesAmt>
+      </OtherExpensesGrp>
+      <OtherExpensesGrp>
+        <Desc>CREDIT CARD FEES AND BANK</Desc>
+        <TotalAmt>74183</TotalAmt>
+        <ProgramServicesAmt>74183</ProgramServicesAmt>
+      </OtherExpensesGrp>
+      <OtherExpensesGrp>
+        <Desc>EQUIPMENT MAINTENANCE</Desc>
+        <TotalAmt>28009</TotalAmt>
+        <ProgramServicesAmt>28009</ProgramServicesAmt>
+      </OtherExpensesGrp>
+      <AllOtherExpensesGrp>
+        <TotalAmt>92870</TotalAmt>
+        <ProgramServicesAmt>88372</ProgramServicesAmt>
+        <ManagementAndGeneralAmt>3271</ManagementAndGeneralAmt>
+        <FundraisingAmt>1227</FundraisingAmt>
+      </AllOtherExpensesGrp>
+      <TotalFunctionalExpensesGrp>
+        <TotalAmt>1989006</TotalAmt>
+        <ProgramServicesAmt>1801441</ProgramServicesAmt>
+        <ManagementAndGeneralAmt>136565</ManagementAndGeneralAmt>
+        <FundraisingAmt>51000</FundraisingAmt>
+      </TotalFunctionalExpensesGrp>
+      <CashNonInterestBearingGrp>
+        <BOYAmt>351786</BOYAmt>
+        <EOYAmt>118689</EOYAmt>
+      </CashNonInterestBearingGrp>
+      <PledgesAndGrantsReceivableGrp>
+        <BOYAmt>81988</BOYAmt>
+      </PledgesAndGrantsReceivableGrp>
+      <InventoriesForSaleOrUseGrp>
+        <BOYAmt>55411</BOYAmt>
+        <EOYAmt>50047</EOYAmt>
+      </InventoriesForSaleOrUseGrp>
+      <PrepaidExpensesDefrdChargesGrp>
+        <BOYAmt>14565</BOYAmt>
+        <EOYAmt>15972</EOYAmt>
+      </PrepaidExpensesDefrdChargesGrp>
+      <LandBldgEquipCostOrOtherBssAmt>5168912</LandBldgEquipCostOrOtherBssAmt>
+      <LandBldgEquipAccumDeprecAmt>1791362</LandBldgEquipAccumDeprecAmt>
+      <LandBldgEquipBasisNetGrp>
+        <BOYAmt>3374429</BOYAmt>
+        <EOYAmt>3377550</EOYAmt>
+      </LandBldgEquipBasisNetGrp>
+      <OtherAssetsTotalGrp>
+        <BOYAmt>490145</BOYAmt>
+        <EOYAmt>490151</EOYAmt>
+      </OtherAssetsTotalGrp>
+      <TotalAssetsGrp>
+        <BOYAmt>4368324</BOYAmt>
+        <EOYAmt>4052409</EOYAmt>
+      </TotalAssetsGrp>
+      <AccountsPayableAccrExpnssGrp>
+        <BOYAmt>224291</BOYAmt>
+        <EOYAmt>243755</EOYAmt>
+      </AccountsPayableAccrExpnssGrp>
+      <DeferredRevenueGrp>
+        <BOYAmt>29565</BOYAmt>
+      </DeferredRevenueGrp>
+      <MortgNotesPyblScrdInvstPropGrp>
+        <BOYAmt>1654631</BOYAmt>
+        <EOYAmt>1550000</EOYAmt>
+      </MortgNotesPyblScrdInvstPropGrp>
+      <UnsecuredNotesLoansPayableGrp>
+        <EOYAmt>10000</EOYAmt>
+      </UnsecuredNotesLoansPayableGrp>
+      <OtherLiabilitiesGrp>
+        <BOYAmt>518</BOYAmt>
+        <EOYAmt>500</EOYAmt>
+      </OtherLiabilitiesGrp>
+      <TotalLiabilitiesGrp>
+        <BOYAmt>1909005</BOYAmt>
+        <EOYAmt>1804255</EOYAmt>
+      </TotalLiabilitiesGrp>
+      <OrganizationFollowsFASB117Ind>X</OrganizationFollowsFASB117Ind>
+      <NoDonorRestrictionNetAssetsGrp>
+        <BOYAmt>2459319</BOYAmt>
+        <EOYAmt>2248154</EOYAmt>
+      </NoDonorRestrictionNetAssetsGrp>
+      <TotalNetAssetsFundBalanceGrp>
+        <BOYAmt>2459319</BOYAmt>
+        <EOYAmt>2248154</EOYAmt>
+      </TotalNetAssetsFundBalanceGrp>
+      <TotLiabNetAssetsFundBalanceGrp>
+        <BOYAmt>4368324</BOYAmt>
+        <EOYAmt>4052409</EOYAmt>
+      </TotLiabNetAssetsFundBalanceGrp>
+      <InfoInScheduleOPartXIInd>X</InfoInScheduleOPartXIInd>
+      <ReconcilationRevenueExpnssAmt>-211165</ReconcilationRevenueExpnssAmt>
+      <MethodOfAccountingAccrualInd>X</MethodOfAccountingAccrualInd>
+      <AccountantCompileOrReviewInd>false</AccountantCompileOrReviewInd>
+      <FSAuditedInd>false</FSAuditedInd>
+      <FederalGrantAuditRequiredInd>false</FederalGrantAuditRequiredInd>
+    </IRS990>
+    <IRS990ScheduleA documentId="RetDoc8">
+      <PubliclySupportedOrg509a2Ind>X</PubliclySupportedOrg509a2Ind>
+      <GiftsGrantsContrisRcvd509Grp>
+        <CurrentTaxYearMinus4YearsAmt>422038</CurrentTaxYearMinus4YearsAmt>
+        <CurrentTaxYearMinus3YearsAmt>1338574</CurrentTaxYearMinus3YearsAmt>
+        <CurrentTaxYearMinus2YearsAmt>307432</CurrentTaxYearMinus2YearsAmt>
+        <CurrentTaxYearMinus1YearAmt>238952</CurrentTaxYearMinus1YearAmt>
+        <CurrentTaxYearAmt>180153</CurrentTaxYearAmt>
+        <TotalAmt>2487149</TotalAmt>
+      </GiftsGrantsContrisRcvd509Grp>
+      <GrossReceiptsAdmissionsGrp>
+        <CurrentTaxYearMinus4YearsAmt>1309630</CurrentTaxYearMinus4YearsAmt>
+        <CurrentTaxYearMinus3YearsAmt>1491526</CurrentTaxYearMinus3YearsAmt>
+        <CurrentTaxYearMinus2YearsAmt>1803206</CurrentTaxYearMinus2YearsAmt>
+        <CurrentTaxYearMinus1YearAmt>1708252</CurrentTaxYearMinus1YearAmt>
+        <CurrentTaxYearAmt>1664534</CurrentTaxYearAmt>
+        <TotalAmt>7977148</TotalAmt>
+      </GrossReceiptsAdmissionsGrp>
+      <Total509Grp>
+        <CurrentTaxYearMinus4YearsAmt>1731668</CurrentTaxYearMinus4YearsAmt>
+        <CurrentTaxYearMinus3YearsAmt>2830100</CurrentTaxYearMinus3YearsAmt>
+        <CurrentTaxYearMinus2YearsAmt>2110638</CurrentTaxYearMinus2YearsAmt>
+        <CurrentTaxYearMinus1YearAmt>1947204</CurrentTaxYearMinus1YearAmt>
+        <CurrentTaxYearAmt>1844687</CurrentTaxYearAmt>
+        <TotalAmt>10464297</TotalAmt>
+      </Total509Grp>
+      <AmountsRcvdDsqlfyPersonGrp>
+        <CurrentTaxYearMinus3YearsAmt>950000</CurrentTaxYearMinus3YearsAmt>
+        <CurrentTaxYearMinus2YearsAmt>55000</CurrentTaxYearMinus2YearsAmt>
+        <CurrentTaxYearAmt>10000</CurrentTaxYearAmt>
+        <TotalAmt>1015000</TotalAmt>
+      </AmountsRcvdDsqlfyPersonGrp>
+      <SubstAndDsqlfyPrsnsTotGrp>
+        <CurrentTaxYearMinus3YearsAmt>950000</CurrentTaxYearMinus3YearsAmt>
+        <CurrentTaxYearMinus2YearsAmt>55000</CurrentTaxYearMinus2YearsAmt>
+        <CurrentTaxYearAmt>10000</CurrentTaxYearAmt>
+        <TotalAmt>1015000</TotalAmt>
+      </SubstAndDsqlfyPrsnsTotGrp>
+      <PublicSupportTotal509Amt>9449297</PublicSupportTotal509Amt>
+      <TotalSupportCalendarYearGrp>
+        <CurrentTaxYearMinus4YearsAmt>1731668</CurrentTaxYearMinus4YearsAmt>
+        <CurrentTaxYearMinus3YearsAmt>2830100</CurrentTaxYearMinus3YearsAmt>
+        <CurrentTaxYearMinus2YearsAmt>2110638</CurrentTaxYearMinus2YearsAmt>
+        <CurrentTaxYearMinus1YearAmt>1947204</CurrentTaxYearMinus1YearAmt>
+        <CurrentTaxYearAmt>1844687</CurrentTaxYearAmt>
+        <TotalAmt>10464297</TotalAmt>
+      </TotalSupportCalendarYearGrp>
+      <PublicSupportCY509Pct>0.90300</PublicSupportCY509Pct>
+      <PublicSupportPY509Pct>0.90110</PublicSupportPY509Pct>
+      <InvestmentIncomeCYPct>0.00000</InvestmentIncomeCYPct>
+      <InvestmentIncomePYPct>0.00000</InvestmentIncomePYPct>
+      <ThirtyThrPctSuprtTestsCY509Ind>X</ThirtyThrPctSuprtTestsCY509Ind>
+    </IRS990ScheduleA>
+    <IRS990ScheduleB documentId="RetDoc1">
+      <ContributorInformationGrp>
+        <ContributorNum>RESTRICTED</ContributorNum>
+        <ContributorBusinessName>
+          <BusinessNameLine1>RESTRICTED</BusinessNameLine1>
+        </ContributorBusinessName>
+        <ContributorUSAddress>
+          <AddressLine1>RESTRICTED</AddressLine1>
+          <AddressLine2>RESTRICTED</AddressLine2>
+          <City>RESTRICTED</City>
+          <State>RESTRICTED</State>
+          <ZIPCode>RESTRICTED</ZIPCode>
+        </ContributorUSAddress>
+        <TotalContributionsAmt>RESTRICTED</TotalContributionsAmt>
+      </ContributorInformationGrp>
+    </IRS990ScheduleB>
+    <IRS990ScheduleD documentId="RetDoc4">
+      <LandGrp>
+        <OtherCostOrOtherBasisAmt>1762628</OtherCostOrOtherBasisAmt>
+        <BookValueAmt>1762628</BookValueAmt>
+      </LandGrp>
+      <OtherLandBuildingsGrp>
+        <OtherCostOrOtherBasisAmt>3406284</OtherCostOrOtherBasisAmt>
+        <DepreciationAmt>1791362</DepreciationAmt>
+        <BookValueAmt>1614922</BookValueAmt>
+      </OtherLandBuildingsGrp>
+      <TotalBookValueLandBuildingsAmt>3377550</TotalBookValueLandBuildingsAmt>
+      <OtherAssetsOrgGrp>
+        <Desc>4020 SARASOTA CREW</Desc>
+        <BookValueAmt>326177</BookValueAmt>
+      </OtherAssetsOrgGrp>
+      <OtherAssetsOrgGrp>
+        <Desc>4030 SARASTOA CREW</Desc>
+        <BookValueAmt>152884</BookValueAmt>
+      </OtherAssetsOrgGrp>
+      <OtherAssetsOrgGrp>
+        <Desc>CIP NEW PROJECT</Desc>
+        <BookValueAmt>7600</BookValueAmt>
+      </OtherAssetsOrgGrp>
+      <OtherAssetsOrgGrp>
+        <Desc>DEPOSITS</Desc>
+        <BookValueAmt>2790</BookValueAmt>
+      </OtherAssetsOrgGrp>
+      <OtherAssetsOrgGrp>
+        <Desc>UNDEPOSITED FUNDS</Desc>
+        <BookValueAmt>700</BookValueAmt>
+      </OtherAssetsOrgGrp>
+      <TotalBookValueOtherAssetsAmt>490151</TotalBookValueOtherAssetsAmt>
+      <OtherLiabilitiesOrgGrp>
+        <Desc>DEPOSITS RENTAL</Desc>
+        <Amt>500</Amt>
+      </OtherLiabilitiesOrgGrp>
+      <TotalLiabilityAmt>500</TotalLiabilityAmt>
+      <TotalRevEtcAuditedFinclStmtAmt>1777841</TotalRevEtcAuditedFinclStmtAmt>
+      <RevenueSubtotalAmt>1777841</RevenueSubtotalAmt>
+      <TotalRevenuePerForm990Amt>1777841</TotalRevenuePerForm990Amt>
+      <TotExpnsEtcAuditedFinclStmtAmt>1989006</TotExpnsEtcAuditedFinclStmtAmt>
+      <ExpensesSubtotalAmt>1989006</ExpensesSubtotalAmt>
+      <TotalExpensesPerForm990Amt>1989006</TotalExpensesPerForm990Amt>
+      <SupplementalInformationDetail>
+        <FormAndLineReferenceDesc>SCHEDULE D, PAGE 4, PART XI, LINE 2D</FormAndLineReferenceDesc>
+        <ExplanationTxt>CHANGE IN DISCOUNT ON PLEDGES 0 COST OF INVENTORY 0</ExplanationTxt>
+      </SupplementalInformationDetail>
+      <SupplementalInformationDetail>
+        <FormAndLineReferenceDesc>SCHEDULE D, PAGE 4, PART XI, LINE 4B</FormAndLineReferenceDesc>
+        <ExplanationTxt>SPECIAL EVENT EXPENSES 0</ExplanationTxt>
+      </SupplementalInformationDetail>
+      <SupplementalInformationDetail>
+        <FormAndLineReferenceDesc>SCHEDULE D, PAGE 4, PART XII, LINE 2D</FormAndLineReferenceDesc>
+        <ExplanationTxt>COST OF SALES 0</ExplanationTxt>
+      </SupplementalInformationDetail>
+      <SupplementalInformationDetail>
+        <FormAndLineReferenceDesc>SCHEDULE D, PAGE 4, PART XII, LINE 4B</FormAndLineReferenceDesc>
+        <ExplanationTxt>SPECIAL EVENT EXPENSE 0</ExplanationTxt>
+      </SupplementalInformationDetail>
+    </IRS990ScheduleD>
+    <IRS990ScheduleG documentId="RetDoc5">
+      <FundraisingEventInformationGrp>
+        <Event1Nm>BANQUET</Event1Nm>
+        <GrossReceiptsEvent1Amt>17120</GrossReceiptsEvent1Amt>
+        <GrossRevenueEvent1Amt>17120</GrossRevenueEvent1Amt>
+        <OtherDirectExpensesEvent1Amt>30221</OtherDirectExpensesEvent1Amt>
+        <GrossReceiptsTotalAmt>17120</GrossReceiptsTotalAmt>
+        <GrossRevenueTotalEventsAmt>17120</GrossRevenueTotalEventsAmt>
+        <OthDirectExpnssTotalEventsAmt>30221</OthDirectExpnssTotalEventsAmt>
+        <DirectExpenseSummaryEventsAmt>30221</DirectExpenseSummaryEventsAmt>
+        <NetIncomeSummaryAmt>-13101</NetIncomeSummaryAmt>
+      </FundraisingEventInformationGrp>
+    </IRS990ScheduleG>
+    <IRS990ScheduleL documentId="RetDoc6">
+      <BusTrInvolveInterestedPrsnGrp>
+        <NameOfInterested>
+          <PersonNm>FRIENDS OF SARASOTA CREW INC</PersonNm>
+        </NameOfInterested>
+        <RelationshipDescriptionTxt>OWNER IS SPOUSE</RelationshipDescriptionTxt>
+        <TransactionDesc>MORTGAGE</TransactionDesc>
+        <SharingOfRevenuesInd>false</SharingOfRevenuesInd>
+      </BusTrInvolveInterestedPrsnGrp>
+      <SupplementalInformationDetail>
+        <FormAndLineReferenceDesc>SCHEDULE L, PART V</FormAndLineReferenceDesc>
+        <ExplanationTxt>(A) NAME OF PERSON: FRIENDS OF SARASOTA CREW, LLC (B) RELATIONSHIP BETWEEN INTERESTED PERSON AND ORGANIZATION: AN OWNER IS A SPOUSE OF A CURRENT DIRECTOR. (C) AMOUNT OF TRANSACTION IS 975,000. (D) DESCRIPTION OF TRANSACTION: MORGAGE DEBT ON LAND OWNED BY THE ORGANIZATION. (E) SHARING OF ORGANIZATION'S REVENUES: NO</ExplanationTxt>
+      </SupplementalInformationDetail>
+    </IRS990ScheduleL>
+    <IRS990ScheduleO documentId="RetDoc7">
+      <SupplementalInformationDetail>
+        <FormAndLineReferenceDesc>FORM 990 - ORGANIZATION'S MISSION</FormAndLineReferenceDesc>
+        <ExplanationTxt>THE ORGANIZATIONS MISSION IS TO PROVIDE A POSITIVE, DEVELOPMENTAL AND COMPETITIVE ROWING EXPERIENCE FOR YOUTH IN SARASOTA, FL AND TO USE THE SPORT OF ROWING TO PROMOTE A STRONG CHARACTER, INTEGRITY, POSITIVE SELF- CONCEPT, AND HEALTHFUL LIFESTYLE AMONG ITS STUDENT ATHLETES.</ExplanationTxt>
+      </SupplementalInformationDetail>
+      <SupplementalInformationDetail>
+        <FormAndLineReferenceDesc>FORM 990, PAGE 6, PART VI, LINE 11B</FormAndLineReferenceDesc>
+        <ExplanationTxt>FORM 990 IS PROVIDED TO THE FINANCE COMMITTEE AND THE BOARD OF DIRECTORS REVIEW AND DISCUSSION PRIOR TO IT'S FILING.</ExplanationTxt>
+      </SupplementalInformationDetail>
+      <SupplementalInformationDetail>
+        <FormAndLineReferenceDesc>FORM 990, PAGE 6, PART VI, LINE 12C</FormAndLineReferenceDesc>
+        <ExplanationTxt>THE BOARD OF DIRECTORS REQUIRES EACH MEMBER TO DISCLOSE CONFLICTS OF INTEREST WITH THE MEMBERSHIP. EACH MEMBER HAS READ AND AGREED TO THE TERMS OF THE ORGANIZATIONS CONFLICT OF INTEREST POLICY.</ExplanationTxt>
+      </SupplementalInformationDetail>
+      <SupplementalInformationDetail>
+        <FormAndLineReferenceDesc>FORM 990, PAGE 6, PART VI, LINE 15A</FormAndLineReferenceDesc>
+        <ExplanationTxt>BOARD OF DIRECTORS DELIBERATION AND REVIEW OF CONTRACT BEFORE APPROVAL. THE BOARD ALSO USES DATA TO COMPARE COMPENSATION PACKAGES OF SIMILAR NON- PROFIT ORGANIZATIONS.</ExplanationTxt>
+      </SupplementalInformationDetail>
+      <SupplementalInformationDetail>
+        <FormAndLineReferenceDesc>FORM 990, PAGE 6, PART VI, LINE 19</FormAndLineReferenceDesc>
+        <ExplanationTxt>THE ORGANIZATIONS GOVERNING DOCUMENTS AND FINANCIAL STATEMENTS ARE AVAILABLE THROUGH VARIOUS FEDERAL AND STATE FILINGS AND THEIR PUBLIC INFORMATION LAWS. FINANCIAL STATEMENTS ARE ALSO POSTED TO THE ORGANIZATIONS WEBSITE. PAPER COPIES MAY BE REQUESTED IN WRITING FROM ADMINISTRATIVE OFFICE LOCATED AT 343 PALMETTO AVE, OSPREY, FL 34229.</ExplanationTxt>
+      </SupplementalInformationDetail>
+      <SupplementalInformationDetail>
+        <FormAndLineReferenceDesc>FORM 990, PART XI, LINE 9</FormAndLineReferenceDesc>
+        <ExplanationTxt>CHANGE IN DISCOUNT ON PLEDGES 0 COST OF INVENTORY 0 SPECIAL EVENT EXPENSES 0 COST OF SALES 0 SPECIAL EVENT EXPENSE 0</ExplanationTxt>
+      </SupplementalInformationDetail>
+    </IRS990ScheduleO>
+  </ReturnData>
+</Return>

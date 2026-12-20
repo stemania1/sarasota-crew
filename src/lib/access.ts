@@ -4,21 +4,24 @@ import type { Member } from "@/lib/queries";
 import { viewerLabel, type VerifiedViewer } from "@/lib/viewer";
 
 const STAFF_ROLES = new Set(["staff", "admin"]);
-const MEMBER_ROLES = new Set(["member", "parent", "coach", "staff", "admin"]);
+const BOARD_ROLES = new Set(["board", "staff", "admin"]);
+const MEMBER_ROLES = new Set(["member", "parent", "coach", "board", "staff", "admin"]);
 
 export type Access = {
   staff: boolean;
   member: boolean;
+  board: boolean;
   row: Member | null;
 };
 
-const NONE: Access = { staff: false, member: false, row: null };
+const NONE: Access = { staff: false, member: false, board: false, row: null };
 
 function asAccess(row: Member | null): Access {
-  if (!row || row.status !== "active" || row.sample) return { staff: false, member: false, row };
+  if (!row || row.status !== "active" || row.sample) return { staff: false, member: false, board: false, row };
   return {
     staff: STAFF_ROLES.has(row.role),
     member: MEMBER_ROLES.has(row.role),
+    board: BOARD_ROLES.has(row.role),
     row,
   };
 }
@@ -110,6 +113,13 @@ export async function requireStaff(): Promise<VerifiedViewer> {
   const viewer = await guardWrite();
   const access = await claimClubSeat(viewer);
   if (!access.staff) throw new GuardError("role");
+  return viewer;
+}
+
+export async function requireBoard(): Promise<VerifiedViewer> {
+  const viewer = await guardWrite();
+  const access = await claimClubSeat(viewer);
+  if (!access.board) throw new GuardError("role");
   return viewer;
 }
 

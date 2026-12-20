@@ -26,7 +26,7 @@ export default async function DocumentsPage() {
     <>
       <Banner title="Documents" crumbs={[{ href: "/", label: "Home" }, { label: "Documents" }]} />
       <div className="site-wrap page-pad">
-        <p><a href="/member/profile">Your profile</a></p>
+        <p><a href="/member/profile">Your profile</a>{access?.board ? <> · <a href="/board">Board portal</a></> : null}</p>
         <DocumentBrowser
           viewBase="/member/documents"
           categories={categories}

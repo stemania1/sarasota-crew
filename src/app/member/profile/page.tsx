@@ -65,6 +65,7 @@ export default async function ProfilePage({ searchParams }: { searchParams: Prom
             <label className="check"><input type="checkbox" name="dark_mode" defaultChecked={profile.dark_mode} /> Dark mode</label>
             <p className="muted">Registered {prettyStamp(profile.registered_at)}. Last visited {profile.last_visited ? prettyStamp(profile.last_visited) : "just now"}.</p>
             <p className="muted">Passkeys are not used. This portal follows your login session.</p>
+            {access.board ? <p><a href="/board">Board portal</a></p> : null}
             <SubmitButton>Save profile</SubmitButton>
           </form>
         </div>

@@ -6,6 +6,7 @@ import type { NextConfig } from "next";
 // Next matches this key with picomatch `{ contains: true }`, so "*" covers every route.
 const serverlessAssets = [
   "./migrations/**/*",
+  "./data/board-990s/**/*",
   "./node_modules/@electric-sql/pglite/dist/**/*",
 ];
 

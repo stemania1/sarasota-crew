@@ -116,6 +116,7 @@ export default async function AdminPage({
     <div className="admin-shell">
       <aside className="side">
         <p><Link href="/">View the site</Link></p>
+        <p><Link href="/board">Board portal</Link></p>
         {LINKS.map(([href, label]) => (
           <Link key={href || "home"} href={href ? `/admin/${href}` : "/admin"} aria-current={section === href ? "page" : undefined}>{label}</Link>
         ))}
@@ -395,7 +396,7 @@ async function Documents({ query }: { query: Query }) {
   return (
     <>
       <h1>Member documents</h1>
-      <p className="muted">Public files also appear on Financials. Member files appear in the portal.</p>
+      <p className="muted">Public files also appear on Financials. Member files appear in the member portal. Board files appear in the board portal.</p>
       <table className="admin-table">
         <tbody>
           {docs.map((doc) => (
@@ -417,7 +418,7 @@ async function Documents({ query }: { query: Query }) {
         <datalist id="doc-categories">{categories.map((category) => <option key={category.name} value={category.name} />)}</datalist>
         <label className="field"><span>Description</span><input name="description" defaultValue={editing?.description ?? ""} /></label>
         <label className="field"><span>Audience</span>
-          <select name="visibility" defaultValue={editing?.visibility ?? "member"}><option value="member">member</option><option value="public">public</option></select>
+          <select name="visibility" defaultValue={editing?.visibility ?? "member"}><option value="member">member</option><option value="public">public</option><option value="board">board</option></select>
         </label>
         <label className="field"><span>Text</span><textarea name="content_text" defaultValue={editing?.content_text ?? ""} /></label>
         <label className="field"><span>Or upload a PDF or image</span><input name="file" type="file" accept="application/pdf,image/png,image/jpeg,image/webp,text/plain" /></label>
@@ -504,7 +505,7 @@ async function Members({ viewerSub, query }: { viewerSub: string; query: Query }
   return (
     <>
       <h1>Members & roles</h1>
-      <p className="muted">Staff and admin roles open this portal. Member, parent, and coach roles use the member library. The first real account becomes the club admin. Sample people use example.com addresses.</p>
+      <p className="muted">Staff and admin roles open this portal. Board, staff, and admin roles open the board portal. Member, parent, coach, and board roles use the member library. The first real account becomes the club admin. Sample people use example.com addresses.</p>
       <table className="admin-table">
         <tbody>
           {members.map((member) => (
@@ -524,7 +525,7 @@ async function Members({ viewerSub, query }: { viewerSub: string; query: Query }
         <label className="field"><span>Name</span><input name="display_name" defaultValue={editing?.display_name ?? ""} required /></label>
         <label className="field"><span>Email</span><input name="email" type="email" defaultValue={editing?.email ?? ""} /></label>
         <label className="field"><span>Role</span>
-          <select name="role" defaultValue={editing?.role ?? "member"}>{["member","parent","coach","staff","admin"].map((role) => <option key={role}>{role}</option>)}</select>
+          <select name="role" defaultValue={editing?.role ?? "member"}>{["member","parent","coach","board","staff","admin"].map((role) => <option key={role}>{role}</option>)}</select>
         </label>
         <label className="field"><span>Status</span>
           <select name="status" defaultValue={editing?.status ?? "active"}><option>active</option><option>inactive</option></select>

@@ -17,7 +17,15 @@ export const DEMO_ACCOUNTS = {
     name: "Demo Member",
     role: "member",
   },
+  board: {
+    sub: "demo:board",
+    email: "board.demo@sarasotacrew.example",
+    name: "Demo Board Member",
+    role: "board",
+  },
 } as const;
+
+const DEMO_SUBS = new Set<string>(Object.values(DEMO_ACCOUNTS).map((account) => account.sub));
 
 export type DemoKey = keyof typeof DEMO_ACCOUNTS;
 
@@ -60,16 +68,21 @@ export function decodeSession(token: string | undefined): SessionPayload | null 
     if (typeof parsed.sub !== "string" || parsed.sub === "") return null;
     if (typeof parsed.email !== "string" || typeof parsed.name !== "string") return null;
     if (typeof parsed.exp !== "number" || parsed.exp < Date.now() / 1000) return null;
-    if (parsed.sub !== DEMO_ACCOUNTS.admin.sub && parsed.sub !== DEMO_ACCOUNTS.member.sub) return null;
+    if (!DEMO_SUBS.has(parsed.sub)) return null;
     return { sub: parsed.sub, email: parsed.email, name: parsed.name, exp: parsed.exp };
   } catch {
     return null;
   }
 }
 
+export function demoAccountFromSub(sub: string) {
+  return Object.values(DEMO_ACCOUNTS).find((account) => account.sub === sub) ?? null;
+}
+
 export function demoKeyFromSub(sub: string): DemoKey | null {
   if (sub === DEMO_ACCOUNTS.admin.sub) return "admin";
   if (sub === DEMO_ACCOUNTS.member.sub) return "member";
+  if (sub === DEMO_ACCOUNTS.board.sub) return "board";
   return null;
 }
 
@@ -117,9 +130,9 @@ export async function setDemoSession(account: DemoKey): Promise<void> {
   });
 }
 
-/** Keep the two public demo directory rows available for Vercel logins. */
+/** Keep the public demo directory rows available for Vercel logins. */
 export async function ensureDemoRoster(): Promise<void> {
-  for (const account of [DEMO_ACCOUNTS.admin, DEMO_ACCOUNTS.member]) {
+  for (const account of [DEMO_ACCOUNTS.admin, DEMO_ACCOUNTS.member, DEMO_ACCOUNTS.board]) {
     await sql(
       `insert into members (viewer_sub, display_name, email, role, status, waiver_status, sample, last_visited)
        values ($1, $2, $3, $4, 'active', 'pending', false, now())

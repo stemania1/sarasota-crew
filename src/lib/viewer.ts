@@ -1,6 +1,6 @@
 import { cookies, headers } from "next/headers";
 import { getIdentity } from "../../cursor/identity.js";
-import { decodeSession, DEMO_ACCOUNTS, ensureDemoRoster, SESSION_COOKIE, tokenFromCookieHeader } from "@/lib/session";
+import { decodeSession, demoAccountFromSub, ensureDemoRoster, SESSION_COOKIE, tokenFromCookieHeader } from "@/lib/session";
 
 export type VerifiedViewer = {
   verified: true;
@@ -41,7 +41,8 @@ function asViewer(value: unknown): Viewer {
 function viewerFromDemoToken(token: string | undefined): Viewer | null {
   const session = decodeSession(token);
   if (!session) return null;
-  const account = session.sub === DEMO_ACCOUNTS.admin.sub ? DEMO_ACCOUNTS.admin : DEMO_ACCOUNTS.member;
+  const account = demoAccountFromSub(session.sub);
+  if (!account) return null;
   return {
     verified: true,
     simulated: true,

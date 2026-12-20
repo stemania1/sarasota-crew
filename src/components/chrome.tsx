@@ -1,13 +1,17 @@
 import Link from "next/link";
+import { lookupAccess } from "@/lib/access";
 import { BRAND, setting } from "@/lib/brand";
 import { portalMode } from "@/lib/portal";
 import { getSettings } from "@/lib/queries";
+import { currentViewer } from "@/lib/viewer";
 import { pledgeGift, requestInterest, requestProduct, sendContact, sendNewsletter, submitRegistration } from "@/server/actions";
 import { MainNav, SubmitButton } from "@/components/interactive";
 
 export async function SiteHeader() {
   const settings = await getSettings();
   const mode = await portalMode();
+  const viewer = await currentViewer();
+  const access = viewer.verified ? await lookupAccess(viewer) : null;
   const phone = setting(settings, "phone", BRAND.phone);
   const email = setting(settings, "email", BRAND.email);
   return (
@@ -29,7 +33,7 @@ export async function SiteHeader() {
       <div className="nav-bar">
         <div className="site-wrap nav-row">
           <Link href="/"><img className="logo" src="/brand/logo.png" alt="Sarasota Crew — Empowering Lives. One Rower At A Time." /></Link>
-          <MainNav mode={mode} />
+          <MainNav mode={mode} canBoard={access?.board === true} />
         </div>
       </div>
     </header>
@@ -65,6 +69,7 @@ export async function SiteFooter({ canWrite }: { canWrite: boolean }) {
           <p><Link href="/about/financials">Financials</Link></p>
           <p><Link href="/#contact">Contact</Link></p>
           <p><Link href="/admin">Staff admin</Link></p>
+          <p><Link href="/board">Board Portal</Link></p>
         </div>
         {canWrite ? <NewsletterForm /> : <p>Newsletter signup opens for a signed-in viewer.</p>}
       </div>

@@ -332,6 +332,22 @@ textarea { min-height: 110px; resize: vertical; }
 .switch[aria-pressed="true"] i { left: auto; right: 6px; }
 .switch-label { font-size: 0.75rem; font-weight: 700; }
 .login-card { max-width: 460px; margin: 0 auto; }
+.board-portal h2.section-title { margin-top: 2rem; }
+.board-kpis { grid-template-columns: 1fr; }
+.board-kpi span { display: block; }
+.board-kpi strong { margin: 0.25rem 0; }
+.board-table-wrap { overflow-x: auto; margin: 0.8rem 0 1.4rem; background: var(--paper); border: 1px solid var(--line); border-radius: 14px; }
+.board-table { width: 100%; border-collapse: collapse; min-width: 720px; }
+.board-table caption { text-align: left; font-family: var(--font-poppins), sans-serif; color: var(--heading); padding: 0.8rem 0.9rem 0.2rem; font-weight: 600; }
+.board-table th, .board-table td { padding: 0.55rem 0.7rem; border-top: 1px solid var(--line); text-align: right; white-space: nowrap; }
+.board-table th[scope="row"], .board-table thead th:first-child { text-align: left; white-space: normal; }
+.board-table thead th { font-size: 0.75rem; letter-spacing: 0.04em; text-transform: uppercase; color: var(--muted); }
+.board-table tr.total th, .board-table tr.total td { font-weight: 700; background: #f7f1e4; }
+.board-table tr.stub th, .board-table tr.stub td { background: #eef2f8; }
+.board-notes, .board-pdfs, .board-docs { padding-left: 1.1rem; }
+.board-filings { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 0.8rem 0 1.2rem; }
+.board-docs { list-style: none; padding: 0; }
+.board-docs li { background: var(--paper); border: 1px solid var(--line); border-radius: 12px; padding: 0.9rem 1rem; margin-bottom: 0.7rem; }
 .note { background: #f7f1e4; color: #3d3422; border: 1px solid #ead9b0; border-radius: 10px; padding: 0.75rem 0.85rem; }
 .dark .note { background: #3a311c; color: #f6ead0; border-color: #8a7340; }
 
@@ -339,6 +355,7 @@ textarea { min-height: 110px; resize: vertical; }
   .grid-2 { grid-template-columns: 1fr 1fr; }
   .grid-3 { grid-template-columns: repeat(3, 1fr); }
   .stats { grid-template-columns: repeat(4, 1fr); }
+  .board-kpis { grid-template-columns: repeat(3, 1fr); }
   .doc-grid.gallery { grid-template-columns: repeat(2, 1fr); }
   .footer-grid { grid-template-columns: 1.3fr 0.8fr 0.8fr 1fr; }
   .form-grid.two { grid-template-columns: 1fr 1fr; }
